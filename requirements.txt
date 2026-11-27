@@ -1,0 +1,13 @@
+torch>=2.4
+transformers>=4.49
+accelerate>=1.0
+peft>=0.12
+bitsandbytes>=0.44
+datasets
+qwen-vl-utils
+scikit-learn
+scipy
+numpy
+Pillow
+tqdm
+tensorboard

@@ -1,0 +1,3 @@
+{"id": "0_0", "image": "scene/tile_0000.png", "messages": [{"role": "user", "content": "这张由高光谱假彩色、主成分和高度图组成的三联场景图里,主要有哪些地物类型?"}, {"role": "assistant", "content": "图中包含:林地(wood)、建筑物(building)、道路(road)。其中占比最高的是林地(wood),约占97%。"}]}
+{"id": "0_1", "image": "scene/tile_0000.png", "messages": [{"role": "user", "content": "请判断该地块的主导地物及其分布特征。"}, {"role": "assistant", "content": "主导地物为林地(wood)。同时存在少量道路(road),呈零星分布。"}]}
+{"id": "0_2", "image": "scene/tile_0000.png", "messages": [{"role": "user", "content": "如果要在该区域开展精细化农业管理,你会优先关注哪一类地块?为什么?"}, {"role": "assistant", "content": "从地物构成看(林地(wood)、建筑物(building)、道路(road)),优先关注林地(wood)地块:它是主导类型(约97%),管理措施的收益面最大。"}]}

@@ -1,0 +1,192 @@
+[
+ {
+  "id": 0,
+  "x": 0,
+  "y": 0,
+  "h": 80,
+  "w": 80,
+  "scene": "scene/tile_0000.png",
+  "cls": "cls/tile_0000.png",
+  "ids": "ids/tile_0000.npy",
+  "classes_present": [
+   2,
+   4,
+   6
+  ]
+ },
+ {
+  "id": 1,
+  "x": 80,
+  "y": 0,
+  "h": 80,
+  "w": 80,
+  "scene": "scene/tile_0001.png",
+  "cls": "cls/tile_0001.png",
+  "ids": "ids/tile_0001.npy",
+  "classes_present": [
+   2,
+   6
+  ]
+ },
+ {
+  "id": 2,
+  "x": 160,
+  "y": 0,
+  "h": 80,
+  "w": 80,
+  "scene": "scene/tile_0002.png",
+  "cls": "cls/tile_0002.png",
+  "ids": "ids/tile_0002.npy",
+  "classes_present": [
+   1,
+   2,
+   3,
+   6
+  ]
+ },
+ {
+  "id": 3,
+  "x": 320,
+  "y": 0,
+  "h": 80,
+  "w": 80,
+  "scene": "scene/tile_0003.png",
+  "cls": "cls/tile_0003.png",
+  "ids": "ids/tile_0003.npy",
+  "classes_present": [
+   2,
+   6
+  ]
+ },
+ {
+  "id": 4,
+  "x": 400,
+  "y": 0,
+  "h": 80,
+  "w": 80,
+  "scene": "scene/tile_0004.png",
+  "cls": "cls/tile_0004.png",
+  "ids": "ids/tile_0004.npy",
+  "classes_present": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": 5,
+  "x": 480,
+  "y": 0,
+  "h": 80,
+  "w": 80,
+  "scene": "scene/tile_0005.png",
+  "cls": "cls/tile_0005.png",
+  "ids": "ids/tile_0005.npy",
+  "classes_present": [
+   3,
+   5,
+   6
+  ]
+ },
+ {
+  "id": 6,
+  "x": 0,
+  "y": 80,
+  "h": 80,
+  "w": 80,
+  "scene": "scene/tile_0006.png",
+  "cls": "cls/tile_0006.png",
+  "ids": "ids/tile_0006.npy",
+  "classes_present": [
+   4
+  ]
+ },
+ {
+  "id": 7,
+  "x": 80,
+  "y": 80,
+  "h": 80,
+  "w": 80,
+  "scene": "scene/tile_0007.png",
+  "cls": "cls/tile_0007.png",
+  "ids": "ids/tile_0007.npy",
+  "classes_present": [
+   2,
+   4,
+   6
+  ]
+ },
+ {
+  "id": 8,
+  "x": 160,
+  "y": 80,
+  "h": 80,
+  "w": 80,
+  "scene": "scene/tile_0008.png",
+  "cls": "cls/tile_0008.png",
+  "ids": "ids/tile_0008.npy",
+  "classes_present": [
+   1,
+   2,
+   3,
+   6
+  ]
+ },
+ {
+  "id": 9,
+  "x": 240,
+  "y": 80,
+  "h": 80,
+  "w": 80,
+  "scene": "scene/tile_0009.png",
+  "cls": "cls/tile_0009.png",
+  "ids": "ids/tile_0009.npy",
+  "classes_present": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "id": 10,
+  "x": 320,
+  "y": 80,
+  "h": 80,
+  "w": 80,
+  "scene": "scene/tile_0010.png",
+  "cls": "cls/tile_0010.png",
+  "ids": "ids/tile_0010.npy",
+  "classes_present": [
+   3,
+   5,
+   6
+  ]
+ },
+ {
+  "id": 11,
+  "x": 400,
+  "y": 80,
+  "h": 80,
+  "w": 80,
+  "scene": "scene/tile_0011.png",
+  "cls": "cls/tile_0011.png",
+  "ids": "ids/tile_0011.npy",
+  "classes_present": [
+   5
+  ]
+ },
+ {
+  "id": 12,
+  "x": 480,
+  "y": 80,
+  "h": 80,
+  "w": 80,
+  "scene": "scene/tile_0012.png",
+  "cls": "cls/tile_0012.png",
+  "ids": "ids/tile_0012.npy",
+  "classes_present": [
+   2,
+   5,
+   6
+  ]
+ }
+]

@@ -1,0 +1,685 @@
+{
+ "vlm_stats_hybrid": {
+  "summary": {
+   "n": 13,
+   "set_precision": 0.808,
+   "set_recall": 0.641,
+   "set_f1_macro": 0.672,
+   "cls_acc_macro": 0.756,
+   "dominant_acc": 0.769,
+   "pct_abs_err_mean": 20.5,
+   "pct_within_10_rate": 0.538,
+   "json_parse_rate": 1.0
+  },
+  "rows": [
+   {
+    "tile": "scene/tile_0000.png",
+    "gt_set": [
+     2,
+     4,
+     6
+    ],
+    "gt_dom": 4,
+    "gt_pct": 96.7,
+    "pred_set": [
+     2,
+     4,
+     6
+    ],
+    "pred_dom": 4,
+    "pred_pct": 95.0,
+    "set_p": 1.0,
+    "set_r": 1.0,
+    "set_f1": 1.0,
+    "cls_acc": 1.0,
+    "dom_ok": true,
+    "pct_abs_err": 1.7,
+    "pct_within_10": true,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": true,\n  \"裸地\": false,\n  \"林地\": true,\n  \"葡萄园\": false,\n  \"道路\": true,\n  \"dominant\": \"林地\",\n  \"dominant_fraction_pct\": 95\n}\n```"
+   },
+   {
+    "tile": "scene/tile_0001.png",
+    "gt_set": [
+     2,
+     6
+    ],
+    "gt_dom": 2,
+    "gt_pct": 59.4,
+    "pred_set": [
+     2,
+     6
+    ],
+    "pred_dom": 2,
+    "pred_pct": 66.0,
+    "set_p": 1.0,
+    "set_r": 1.0,
+    "set_f1": 1.0,
+    "cls_acc": 1.0,
+    "dom_ok": true,
+    "pct_abs_err": 6.6,
+    "pct_within_10": true,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": true,\n  \"裸地\": false,\n  \"林地\": false,\n  \"葡萄园\": false,\n  \"道路\": true,\n  \"dominant\": \"建筑物\",\n  \"dominant_fraction_pct\": 66\n}\n```"
+   },
+   {
+    "tile": "scene/tile_0002.png",
+    "gt_set": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "gt_dom": 6,
+    "gt_pct": 69.9,
+    "pred_set": [
+     5,
+     6
+    ],
+    "pred_dom": 5,
+    "pred_pct": 80.0,
+    "set_p": 0.5,
+    "set_r": 0.25,
+    "set_f1": 0.333,
+    "cls_acc": 0.333,
+    "dom_ok": false,
+    "pct_abs_err": 10.1,
+    "pct_within_10": false,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": false,\n  \"裸地\": false,\n  \"林地\": false,\n  \"葡萄园\": true,\n  \"道路\": true,\n  \"dominant\": \"葡萄园\",\n  \"dominant_fraction_pct\": 80\n}\n```"
+   },
+   {
+    "tile": "scene/tile_0003.png",
+    "gt_set": [
+     2,
+     6
+    ],
+    "gt_dom": 6,
+    "gt_pct": 92.1,
+    "pred_set": [
+     6
+    ],
+    "pred_dom": 6,
+    "pred_pct": 22.0,
+    "set_p": 1.0,
+    "set_r": 0.5,
+    "set_f1": 0.667,
+    "cls_acc": 0.833,
+    "dom_ok": true,
+    "pct_abs_err": 70.1,
+    "pct_within_10": false,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": false,\n  \"裸地\": false,\n  \"林地\": false,\n  \"葡萄园\": false,\n  \"道路\": true,\n  \"dominant\": \"道路\",\n  \"dominant_fraction_pct\": 22\n}\n```"
+   },
+   {
+    "tile": "scene/tile_0004.png",
+    "gt_set": [
+     2,
+     5
+    ],
+    "gt_dom": 5,
+    "gt_pct": 83.2,
+    "pred_set": [
+     2,
+     4,
+     5,
+     6
+    ],
+    "pred_dom": 5,
+    "pred_pct": 81.0,
+    "set_p": 0.5,
+    "set_r": 1.0,
+    "set_f1": 0.667,
+    "cls_acc": 0.667,
+    "dom_ok": true,
+    "pct_abs_err": 2.2,
+    "pct_within_10": true,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": true,\n  \"裸地\": false,\n  \"林地\": true,\n  \"葡萄园\": true,\n  \"道路\": true,\n  \"dominant\": \"葡萄园\",\n  \"dominant_fraction_pct\": 81\n}\n```"
+   },
+   {
+    "tile": "scene/tile_0005.png",
+    "gt_set": [
+     3,
+     5,
+     6
+    ],
+    "gt_dom": 5,
+    "gt_pct": 96.3,
+    "pred_set": [
+     5,
+     6
+    ],
+    "pred_dom": 5,
+    "pred_pct": 97.0,
+    "set_p": 1.0,
+    "set_r": 0.667,
+    "set_f1": 0.8,
+    "cls_acc": 0.833,
+    "dom_ok": true,
+    "pct_abs_err": 0.7,
+    "pct_within_10": true,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": false,\n  \"裸地\": false,\n  \"林地\": false,\n  \"葡萄园\": true,\n  \"道路\": true,\n  \"dominant\": \"葡萄园\",\n  \"dominant_fraction_pct\": 97\n}\n```"
+   },
+   {
+    "tile": "scene/tile_0006.png",
+    "gt_set": [
+     4
+    ],
+    "gt_dom": 4,
+    "gt_pct": 100.0,
+    "pred_set": [
+     4,
+     6
+    ],
+    "pred_dom": 4,
+    "pred_pct": 62.0,
+    "set_p": 0.5,
+    "set_r": 1.0,
+    "set_f1": 0.667,
+    "cls_acc": 0.833,
+    "dom_ok": true,
+    "pct_abs_err": 38.0,
+    "pct_within_10": false,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": false,\n  \"裸地\": false,\n  \"林地\": true,\n  \"葡萄园\": false,\n  \"道路\": true,\n  \"dominant\": \"林地\",\n  \"dominant_fraction_pct\": 62\n}\n```"
+   },
+   {
+    "tile": "scene/tile_0007.png",
+    "gt_set": [
+     2,
+     4,
+     6
+    ],
+    "gt_dom": 4,
+    "gt_pct": 72.9,
+    "pred_set": [
+     2,
+     6
+    ],
+    "pred_dom": 2,
+    "pred_pct": 38.0,
+    "set_p": 1.0,
+    "set_r": 0.667,
+    "set_f1": 0.8,
+    "cls_acc": 0.833,
+    "dom_ok": false,
+    "pct_abs_err": 34.9,
+    "pct_within_10": false,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": true,\n  \"裸地\": false,\n  \"林地\": false,\n  \"葡萄园\": false,\n  \"道路\": true,\n  \"dominant\": \"建筑物\",\n  \"dominant_fraction_pct\": 38\n}\n```"
+   },
+   {
+    "tile": "scene/tile_0008.png",
+    "gt_set": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "gt_dom": 1,
+    "gt_pct": 84.1,
+    "pred_set": [
+     1
+    ],
+    "pred_dom": 1,
+    "pred_pct": 90.0,
+    "set_p": 1.0,
+    "set_r": 0.25,
+    "set_f1": 0.4,
+    "cls_acc": 0.5,
+    "dom_ok": true,
+    "pct_abs_err": 5.9,
+    "pct_within_10": true,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": true,\n  \"建筑物\": false,\n  \"裸地\": false,\n  \"林地\": false,\n  \"葡萄园\": false,\n  \"道路\": false,\n  \"dominant\": \"苹果园\",\n  \"dominant_fraction_pct\": 90\n}\n```"
+   },
+   {
+    "tile": "scene/tile_0009.png",
+    "gt_set": [
+     1,
+     2,
+     3
+    ],
+    "gt_dom": 1,
+    "gt_pct": 86.1,
+    "pred_set": [
+     1,
+     2
+    ],
+    "pred_dom": 1,
+    "pred_pct": 91.0,
+    "set_p": 1.0,
+    "set_r": 0.667,
+    "set_f1": 0.8,
+    "cls_acc": 0.833,
+    "dom_ok": true,
+    "pct_abs_err": 4.9,
+    "pct_within_10": true,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": true,\n  \"建筑物\": true,\n  \"裸地\": false,\n  \"林地\": false,\n  \"葡萄园\": false,\n  \"道路\": false,\n  \"dominant\": \"苹果园\",\n  \"dominant_fraction_pct\": 91\n}\n```"
+   },
+   {
+    "tile": "scene/tile_0010.png",
+    "gt_set": [
+     3,
+     5,
+     6
+    ],
+    "gt_dom": 5,
+    "gt_pct": 83.4,
+    "pred_set": [
+     5,
+     6
+    ],
+    "pred_dom": 5,
+    "pred_pct": 85.0,
+    "set_p": 1.0,
+    "set_r": 0.667,
+    "set_f1": 0.8,
+    "cls_acc": 0.833,
+    "dom_ok": true,
+    "pct_abs_err": 1.6,
+    "pct_within_10": true,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": false,\n  \"裸地\": false,\n  \"林地\": false,\n  \"葡萄园\": true,\n  \"道路\": true,\n  \"dominant\": \"葡萄园\",\n  \"dominant_fraction_pct\": 85\n}\n```"
+   },
+   {
+    "tile": "scene/tile_0011.png",
+    "gt_set": [
+     5
+    ],
+    "gt_dom": 5,
+    "gt_pct": 100.0,
+    "pred_set": [
+     2,
+     4
+    ],
+    "pred_dom": 2,
+    "pred_pct": 20.0,
+    "set_p": 0.0,
+    "set_r": 0.0,
+    "set_f1": 0.0,
+    "cls_acc": 0.5,
+    "dom_ok": false,
+    "pct_abs_err": 80.0,
+    "pct_within_10": false,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": true,\n  \"裸地\": false,\n  \"林地\": true,\n  \"葡萄园\": false,\n  \"道路\": false,\n  \"dominant\": \"建筑物\",\n  \"dominant_fraction_pct\": 20\n}\n```"
+   },
+   {
+    "tile": "scene/tile_0012.png",
+    "gt_set": [
+     2,
+     5,
+     6
+    ],
+    "gt_dom": 5,
+    "gt_pct": 86.8,
+    "pred_set": [
+     5,
+     6
+    ],
+    "pred_dom": 5,
+    "pred_pct": 97.0,
+    "set_p": 1.0,
+    "set_r": 0.667,
+    "set_f1": 0.8,
+    "cls_acc": 0.833,
+    "dom_ok": true,
+    "pct_abs_err": 10.2,
+    "pct_within_10": false,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": false,\n  \"裸地\": false,\n  \"林地\": false,\n  \"葡萄园\": true,\n  \"道路\": true,\n  \"dominant\": \"葡萄园\",\n  \"dominant_fraction_pct\": 97\n}\n```"
+   }
+  ]
+ },
+ "seconds": 28.6,
+ "composite_routeC": {
+  "summary": {
+   "n": 13,
+   "set_f1_macro": 0.672,
+   "cls_acc_macro": 0.756,
+   "dominant_acc": 0.769,
+   "json_parse_rate": 1.0,
+   "note": "dominant already = hybrid argmax (vlm followed evidence exactly)"
+  },
+  "rows": [
+   {
+    "tile": "scene/tile_0000.png",
+    "gt_set": [
+     2,
+     4,
+     6
+    ],
+    "gt_dom": 4,
+    "gt_pct": 96.7,
+    "pred_set": [
+     2,
+     4,
+     6
+    ],
+    "pred_dom": 4,
+    "pred_pct": 95.0,
+    "set_p": 1.0,
+    "set_r": 1.0,
+    "set_f1": 1.0,
+    "cls_acc": 1.0,
+    "dom_ok": true,
+    "pct_abs_err": 1.7,
+    "pct_within_10": true,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": true,\n  \"裸地\": false,\n  \"林地\": true,\n  \"葡萄园\": false,\n  \"道路\": true,\n  \"dominant\": \"林地\",\n  \"dominant_fraction_pct\": 95\n}\n```",
+    "grounding_source": "ddcmse"
+   },
+   {
+    "tile": "scene/tile_0001.png",
+    "gt_set": [
+     2,
+     6
+    ],
+    "gt_dom": 2,
+    "gt_pct": 59.4,
+    "pred_set": [
+     2,
+     6
+    ],
+    "pred_dom": 2,
+    "pred_pct": 66.0,
+    "set_p": 1.0,
+    "set_r": 1.0,
+    "set_f1": 1.0,
+    "cls_acc": 1.0,
+    "dom_ok": true,
+    "pct_abs_err": 6.6,
+    "pct_within_10": true,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": true,\n  \"裸地\": false,\n  \"林地\": false,\n  \"葡萄园\": false,\n  \"道路\": true,\n  \"dominant\": \"建筑物\",\n  \"dominant_fraction_pct\": 66\n}\n```",
+    "grounding_source": "ddcmse"
+   },
+   {
+    "tile": "scene/tile_0002.png",
+    "gt_set": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "gt_dom": 6,
+    "gt_pct": 69.9,
+    "pred_set": [
+     5,
+     6
+    ],
+    "pred_dom": 5,
+    "pred_pct": 80.0,
+    "set_p": 0.5,
+    "set_r": 0.25,
+    "set_f1": 0.333,
+    "cls_acc": 0.333,
+    "dom_ok": false,
+    "pct_abs_err": 10.1,
+    "pct_within_10": false,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": false,\n  \"裸地\": false,\n  \"林地\": false,\n  \"葡萄园\": true,\n  \"道路\": true,\n  \"dominant\": \"葡萄园\",\n  \"dominant_fraction_pct\": 80\n}\n```",
+    "grounding_source": "knn"
+   },
+   {
+    "tile": "scene/tile_0003.png",
+    "gt_set": [
+     2,
+     6
+    ],
+    "gt_dom": 6,
+    "gt_pct": 92.1,
+    "pred_set": [
+     6
+    ],
+    "pred_dom": 6,
+    "pred_pct": 22.0,
+    "set_p": 1.0,
+    "set_r": 0.5,
+    "set_f1": 0.667,
+    "cls_acc": 0.833,
+    "dom_ok": true,
+    "pct_abs_err": 70.1,
+    "pct_within_10": false,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": false,\n  \"裸地\": false,\n  \"林地\": false,\n  \"葡萄园\": false,\n  \"道路\": true,\n  \"dominant\": \"道路\",\n  \"dominant_fraction_pct\": 22\n}\n```",
+    "grounding_source": "knn"
+   },
+   {
+    "tile": "scene/tile_0004.png",
+    "gt_set": [
+     2,
+     5
+    ],
+    "gt_dom": 5,
+    "gt_pct": 83.2,
+    "pred_set": [
+     2,
+     4,
+     5,
+     6
+    ],
+    "pred_dom": 5,
+    "pred_pct": 81.0,
+    "set_p": 0.5,
+    "set_r": 1.0,
+    "set_f1": 0.667,
+    "cls_acc": 0.667,
+    "dom_ok": true,
+    "pct_abs_err": 2.2,
+    "pct_within_10": true,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": true,\n  \"裸地\": false,\n  \"林地\": true,\n  \"葡萄园\": true,\n  \"道路\": true,\n  \"dominant\": \"葡萄园\",\n  \"dominant_fraction_pct\": 81\n}\n```",
+    "grounding_source": "knn"
+   },
+   {
+    "tile": "scene/tile_0005.png",
+    "gt_set": [
+     3,
+     5,
+     6
+    ],
+    "gt_dom": 5,
+    "gt_pct": 96.3,
+    "pred_set": [
+     5,
+     6
+    ],
+    "pred_dom": 5,
+    "pred_pct": 97.0,
+    "set_p": 1.0,
+    "set_r": 0.667,
+    "set_f1": 0.8,
+    "cls_acc": 0.833,
+    "dom_ok": true,
+    "pct_abs_err": 0.7,
+    "pct_within_10": true,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": false,\n  \"裸地\": false,\n  \"林地\": false,\n  \"葡萄园\": true,\n  \"道路\": true,\n  \"dominant\": \"葡萄园\",\n  \"dominant_fraction_pct\": 97\n}\n```",
+    "grounding_source": "ddcmse"
+   },
+   {
+    "tile": "scene/tile_0006.png",
+    "gt_set": [
+     4
+    ],
+    "gt_dom": 4,
+    "gt_pct": 100.0,
+    "pred_set": [
+     4,
+     6
+    ],
+    "pred_dom": 4,
+    "pred_pct": 62.0,
+    "set_p": 0.5,
+    "set_r": 1.0,
+    "set_f1": 0.667,
+    "cls_acc": 0.833,
+    "dom_ok": true,
+    "pct_abs_err": 38.0,
+    "pct_within_10": false,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": false,\n  \"裸地\": false,\n  \"林地\": true,\n  \"葡萄园\": false,\n  \"道路\": true,\n  \"dominant\": \"林地\",\n  \"dominant_fraction_pct\": 62\n}\n```",
+    "grounding_source": "knn"
+   },
+   {
+    "tile": "scene/tile_0007.png",
+    "gt_set": [
+     2,
+     4,
+     6
+    ],
+    "gt_dom": 4,
+    "gt_pct": 72.9,
+    "pred_set": [
+     2,
+     6
+    ],
+    "pred_dom": 2,
+    "pred_pct": 38.0,
+    "set_p": 1.0,
+    "set_r": 0.667,
+    "set_f1": 0.8,
+    "cls_acc": 0.833,
+    "dom_ok": false,
+    "pct_abs_err": 34.9,
+    "pct_within_10": false,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": true,\n  \"裸地\": false,\n  \"林地\": false,\n  \"葡萄园\": false,\n  \"道路\": true,\n  \"dominant\": \"建筑物\",\n  \"dominant_fraction_pct\": 38\n}\n```",
+    "grounding_source": "knn"
+   },
+   {
+    "tile": "scene/tile_0008.png",
+    "gt_set": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "gt_dom": 1,
+    "gt_pct": 84.1,
+    "pred_set": [
+     1
+    ],
+    "pred_dom": 1,
+    "pred_pct": 90.0,
+    "set_p": 1.0,
+    "set_r": 0.25,
+    "set_f1": 0.4,
+    "cls_acc": 0.5,
+    "dom_ok": true,
+    "pct_abs_err": 5.9,
+    "pct_within_10": true,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": true,\n  \"建筑物\": false,\n  \"裸地\": false,\n  \"林地\": false,\n  \"葡萄园\": false,\n  \"道路\": false,\n  \"dominant\": \"苹果园\",\n  \"dominant_fraction_pct\": 90\n}\n```",
+    "grounding_source": "ddcmse"
+   },
+   {
+    "tile": "scene/tile_0009.png",
+    "gt_set": [
+     1,
+     2,
+     3
+    ],
+    "gt_dom": 1,
+    "gt_pct": 86.1,
+    "pred_set": [
+     1,
+     2
+    ],
+    "pred_dom": 1,
+    "pred_pct": 91.0,
+    "set_p": 1.0,
+    "set_r": 0.667,
+    "set_f1": 0.8,
+    "cls_acc": 0.833,
+    "dom_ok": true,
+    "pct_abs_err": 4.9,
+    "pct_within_10": true,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": true,\n  \"建筑物\": true,\n  \"裸地\": false,\n  \"林地\": false,\n  \"葡萄园\": false,\n  \"道路\": false,\n  \"dominant\": \"苹果园\",\n  \"dominant_fraction_pct\": 91\n}\n```",
+    "grounding_source": "ddcmse"
+   },
+   {
+    "tile": "scene/tile_0010.png",
+    "gt_set": [
+     3,
+     5,
+     6
+    ],
+    "gt_dom": 5,
+    "gt_pct": 83.4,
+    "pred_set": [
+     5,
+     6
+    ],
+    "pred_dom": 5,
+    "pred_pct": 85.0,
+    "set_p": 1.0,
+    "set_r": 0.667,
+    "set_f1": 0.8,
+    "cls_acc": 0.833,
+    "dom_ok": true,
+    "pct_abs_err": 1.6,
+    "pct_within_10": true,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": false,\n  \"裸地\": false,\n  \"林地\": false,\n  \"葡萄园\": true,\n  \"道路\": true,\n  \"dominant\": \"葡萄园\",\n  \"dominant_fraction_pct\": 85\n}\n```",
+    "grounding_source": "ddcmse"
+   },
+   {
+    "tile": "scene/tile_0011.png",
+    "gt_set": [
+     5
+    ],
+    "gt_dom": 5,
+    "gt_pct": 100.0,
+    "pred_set": [
+     2,
+     4
+    ],
+    "pred_dom": 2,
+    "pred_pct": 20.0,
+    "set_p": 0.0,
+    "set_r": 0.0,
+    "set_f1": 0.0,
+    "cls_acc": 0.5,
+    "dom_ok": false,
+    "pct_abs_err": 80.0,
+    "pct_within_10": false,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": true,\n  \"裸地\": false,\n  \"林地\": true,\n  \"葡萄园\": false,\n  \"道路\": false,\n  \"dominant\": \"建筑物\",\n  \"dominant_fraction_pct\": 20\n}\n```",
+    "grounding_source": "knn"
+   },
+   {
+    "tile": "scene/tile_0012.png",
+    "gt_set": [
+     2,
+     5,
+     6
+    ],
+    "gt_dom": 5,
+    "gt_pct": 86.8,
+    "pred_set": [
+     5,
+     6
+    ],
+    "pred_dom": 5,
+    "pred_pct": 97.0,
+    "set_p": 1.0,
+    "set_r": 0.667,
+    "set_f1": 0.8,
+    "cls_acc": 0.833,
+    "dom_ok": true,
+    "pct_abs_err": 10.2,
+    "pct_within_10": false,
+    "json_ok": true,
+    "raw": "```json\n{\n  \"苹果园\": false,\n  \"建筑物\": false,\n  \"裸地\": false,\n  \"林地\": false,\n  \"葡萄园\": true,\n  \"道路\": true,\n  \"dominant\": \"葡萄园\",\n  \"dominant_fraction_pct\": 97\n}\n```",
+    "grounding_source": "ddcmse"
+   }
+  ]
+ }
+}
