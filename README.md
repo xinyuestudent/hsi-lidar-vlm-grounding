@@ -147,6 +147,10 @@ data/      不入库:原始数据、切片、指令 JSONL(见 .gitignore)
   - **结论与分类线一致**:证据注入使 dominant 2.1 倍、计数误差减半;架构可插拔性在"分类+检测"双任务验证完毕
 - [ ] (可选保险)QLoRA:仅当 v0 暴露可量化短板 —— **已满足(主导类 9.1%)**,待排期
 
+## 姊妹仓库
+
+检测路线(SRF-Net/SpecDETR 点目标检测 × VLM 计数证据)独立成仓:[SRF-VLM-grounding](https://github.com/xinyuestudent/SRF-VLM-grounding)。
+
 ## 复现说明
 
 - **分类线(Route C)可端到端复现**:`data/` 内含全部输入产物(13 个 Trento tile、渲染脚本、DD-CMSE 全场景预测图切片、kNN/DD-CMSE 混合证据)与全部结果 json;按 Quick Start 顺序执行即可。
