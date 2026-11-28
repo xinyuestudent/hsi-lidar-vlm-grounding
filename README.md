@@ -147,4 +147,14 @@ data/      不入库:原始数据、切片、指令 JSONL(见 .gitignore)
   - **结论与分类线一致**:证据注入使 dominant 2.1 倍、计数误差减半;架构可插拔性在"分类+检测"双任务验证完毕
 - [ ] (可选保险)QLoRA:仅当 v0 暴露可量化短板 —— **已满足(主导类 9.1%)**,待排期
 
-License:代码 MIT(拟),数据遵循各基准原许可。
+## 复现说明
+
+- **分类线(Route C)可端到端复现**:`data/` 内含全部输入产物(13 个 Trento tile、渲染脚本、DD-CMSE 全场景预测图切片、kNN/DD-CMSE 混合证据)与全部结果 json;按 Quick Start 顺序执行即可。
+- **检测线(v0.3)需外部依赖**:SpecDETR 代码与 SPOD 数据来自公开仓库/基准(见 Grounding 注入实验一节);推理时**必须使用与 checkpoint 配对的运行时 config**(work_dirs 内 mmengine 落盘的那份)——默认 config 缺少 `multi_scale_fusion_neck` 会导致权重静默丢弃、mAP 归零(实测教训,详见 Roadmap v0.3)。
+- 评测数字均可在 `data/*.json` 中逐条指认。
+
+License:代码 MIT,数据遵循各基准原许可。
+
+## 引用
+
+若使用本系统的设计(分工式 grounding / 文本证据注入 / 确定性事实层),请引用本仓库;DD-CMSE 与 SpecDETR 方法分别见对应论文。
