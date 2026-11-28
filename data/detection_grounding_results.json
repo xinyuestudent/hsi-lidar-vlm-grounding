@@ -1,0 +1,4891 @@
+{
+ "summary": {
+  "with_evidence": {
+   "n": 100,
+   "set_f1_macro": 0.859,
+   "dominant_acc": 0.45,
+   "count_abs_err_mean": 4.0,
+   "count_within_tol_rate": 0.65,
+   "json_parse_rate": 1.0
+  },
+  "without": {
+   "n": 100,
+   "set_f1_macro": 0.774,
+   "dominant_acc": 0.21,
+   "count_abs_err_mean": 7.7,
+   "count_within_tol_rate": 0.24,
+   "json_parse_rate": 1.0
+  }
+ },
+ "rows": {
+  "with_evidence": [
+   {
+    "set_f1": 0.909,
+    "dom_ok": false,
+    "count_abs_err": 4,
+    "count_within_2": false,
+    "tile": "scene/200555.png",
+    "gt": {
+     "FG": 2,
+     "V_Y_W": 3,
+     "MP": 1,
+     "P_O": 1,
+     "CB": 2
+    },
+    "det": {
+     "FG": 2,
+     "CB": 5,
+     "MP": 1,
+     "V_Y_W": 3,
+     "P_O": 1,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"V_Y_W\", \"FG\", \"MP\", \"P_O\", \"NP\"],\n  \"dominant\": \"CB\",\n  \"count\": 13\n}\n```"
+   },
+   {
+    "set_f1": 0.923,
+    "dom_ok": false,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200103.png",
+    "gt": {
+     "FG": 2,
+     "P_O": 1,
+     "LO": 3,
+     "NP": 1,
+     "MP": 2,
+     "K_N": 1,
+     "V_Y_W": 1
+    },
+    "det": {
+     "FG": 2,
+     "MP": 2,
+     "NP": 4,
+     "K_N": 1,
+     "LO": 1,
+     "V_Y_W": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"NP\", \"FG\", \"MP\", \"K_N\", \"LO\", \"V_Y_W\"],\n  \"dominant\": \"NP\",\n  \"count\": 11\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200023.png",
+    "gt": {
+     "CB": 2,
+     "NP": 2,
+     "P_O": 4,
+     "FG": 2,
+     "V_Y_W": 2,
+     "LO": 2,
+     "K_N": 1
+    },
+    "det": {
+     "FG": 2,
+     "CB": 2,
+     "P_O": 4,
+     "NP": 2,
+     "LO": 2,
+     "K_N": 1,
+     "V_Y_W": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"P_O\", \"FG\", \"CB\", \"NP\", \"LO\", \"V_Y_W\", \"K_N\"],\n  \"dominant\": \"P_O\",\n  \"count\": 15\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200645.png",
+    "gt": {
+     "CB": 1
+    },
+    "det": {
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\"],\n  \"dominant\": \"CB\",\n  \"count\": 1\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200239.png",
+    "gt": {
+     "NP": 3,
+     "MP": 1,
+     "P_O": 1,
+     "LO": 1
+    },
+    "det": {
+     "NP": 4,
+     "MP": 1,
+     "P_O": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"NP\", \"MP\", \"P_O\"],\n  \"dominant\": \"NP\",\n  \"count\": 6\n}\n```"
+   },
+   {
+    "set_f1": 0.909,
+    "dom_ok": true,
+    "count_abs_err": 3,
+    "count_within_2": false,
+    "tile": "scene/200211.png",
+    "gt": {
+     "CB": 1,
+     "V_Y_W": 1,
+     "NP": 1,
+     "K_N": 1,
+     "MP": 2
+    },
+    "det": {
+     "MP": 3,
+     "CB": 2,
+     "NP": 1,
+     "K_N": 1,
+     "V_Y_W": 1,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"CB\", \"NP\", \"K_N\", \"V_Y_W\", \"FG\"],\n  \"dominant\": \"MP\",\n  \"count\": 9\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": true,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200195.png",
+    "gt": {
+     "CB": 5,
+     "MP": 3,
+     "V_Y_W": 3,
+     "FG": 2,
+     "LO": 1,
+     "NP": 1,
+     "K_N": 2
+    },
+    "det": {
+     "FG": 2,
+     "CB": 5,
+     "MP": 3,
+     "NP": 2,
+     "K_N": 2,
+     "V_Y_W": 3,
+     "P_O": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"V_Y_W\", \"FG\", \"NP\", \"K_N\", \"P_O\"],\n  \"dominant\": \"CB\",\n  \"count\": 18\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200121.png",
+    "gt": {
+     "LO": 5,
+     "MP": 6,
+     "NP": 3,
+     "FG": 1,
+     "CB": 2,
+     "P_O": 2,
+     "V_Y_W": 1
+    },
+    "det": {
+     "FG": 1,
+     "CB": 2,
+     "MP": 6,
+     "P_O": 2,
+     "NP": 4,
+     "LO": 4,
+     "V_Y_W": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"NP\", \"LO\", \"CB\", \"P_O\", \"FG\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 20\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 5,
+    "count_within_2": false,
+    "tile": "scene/200643.png",
+    "gt": {
+     "MP": 2,
+     "K_N": 1,
+     "LO": 2,
+     "FG": 1,
+     "CB": 1,
+     "P_O": 1,
+     "V_Y_W": 1
+    },
+    "det": {
+     "FG": 2,
+     "MP": 2,
+     "CB": 4,
+     "LO": 2,
+     "K_N": 1,
+     "P_O": 1,
+     "V_Y_W": 1,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"FG\", \"MP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\", \"NP\"],\n  \"dominant\": \"CB\",\n  \"count\": 14\n}\n```"
+   },
+   {
+    "set_f1": 0.571,
+    "dom_ok": false,
+    "count_abs_err": 2,
+    "count_within_2": true,
+    "tile": "scene/200098.png",
+    "gt": {
+     "MP": 1,
+     "P_O": 1,
+     "LO": 1
+    },
+    "det": {
+     "MP": 1,
+     "P_O": 2,
+     "NP": 1,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"P_O\", \"MP\", \"NP\", \"CB\"],\n  \"dominant\": \"P_O\",\n  \"count\": 5\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": true,
+    "count_abs_err": 3,
+    "count_within_2": true,
+    "tile": "scene/200582.png",
+    "gt": {
+     "LO": 1,
+     "NP": 1,
+     "K_N": 6,
+     "P_O": 1,
+     "MP": 2,
+     "V_Y_W": 1,
+     "FG": 1
+    },
+    "det": {
+     "FG": 3,
+     "MP": 2,
+     "K_N": 6,
+     "NP": 1,
+     "P_O": 2,
+     "V_Y_W": 1,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"K_N\", \"FG\", \"MP\", \"P_O\", \"NP\", \"V_Y_W\", \"CB\"],\n  \"dominant\": \"K_N\",\n  \"count\": 16\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200850.png",
+    "gt": {
+     "MP": 2,
+     "V_Y_W": 2,
+     "CB": 2,
+     "FG": 3,
+     "P_O": 2,
+     "K_N": 1
+    },
+    "det": {
+     "FG": 3,
+     "CB": 3,
+     "MP": 2,
+     "P_O": 2,
+     "K_N": 1,
+     "V_Y_W": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"CB\", \"MP\", \"P_O\", \"V_Y_W\", \"K_N\"],\n  \"dominant\": \"FG\",\n  \"count\": 13\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": false,
+    "count_abs_err": 26,
+    "count_within_2": false,
+    "tile": "scene/200774.png",
+    "gt": {
+     "K_N": 2,
+     "FG": 1,
+     "MP": 3,
+     "CB": 3,
+     "LO": 2,
+     "NP": 1,
+     "P_O": 1
+    },
+    "det": {
+     "FG": 12,
+     "MP": 8,
+     "K_N": 2,
+     "P_O": 1,
+     "LO": 4,
+     "CB": 11,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"CB\", \"MP\", \"LO\", \"K_N\", \"P_O\", \"NP\"],\n  \"dominant\": \"FG\",\n  \"count\": 39\n}\n```"
+   },
+   {
+    "set_f1": 0.8,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200480.png",
+    "gt": {
+     "K_N": 3,
+     "LO": 2,
+     "P_O": 4,
+     "CB": 2,
+     "NP": 1
+    },
+    "det": {
+     "CB": 1,
+     "P_O": 4,
+     "K_N": 3,
+     "LO": 3,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"P_O\", \"K_N\", \"LO\", \"CB\", \"FG\"],\n  \"dominant\": \"P_O\",\n  \"count\": 12\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200087.png",
+    "gt": {
+     "FG": 1,
+     "K_N": 2,
+     "V_Y_W": 2,
+     "CB": 3,
+     "P_O": 2,
+     "NP": 2
+    },
+    "det": {
+     "FG": 1,
+     "CB": 3,
+     "K_N": 2,
+     "NP": 2,
+     "P_O": 2,
+     "V_Y_W": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"K_N\", \"NP\", \"P_O\", \"V_Y_W\", \"FG\"],\n  \"dominant\": \"CB\",\n  \"count\": 12\n}\n```"
+   },
+   {
+    "set_f1": 0.667,
+    "dom_ok": false,
+    "count_abs_err": 3,
+    "count_within_2": false,
+    "tile": "scene/200517.png",
+    "gt": {
+     "V_Y_W": 1,
+     "P_O": 1,
+     "LO": 1,
+     "MP": 1
+    },
+    "det": {
+     "MP": 1,
+     "P_O": 1,
+     "V_Y_W": 1,
+     "NP": 1,
+     "CB": 3
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"P_O\", \"V_Y_W\", \"NP\"],\n  \"dominant\": \"CB\",\n  \"count\": 7\n}\n```"
+   },
+   {
+    "set_f1": 0.909,
+    "dom_ok": false,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200371.png",
+    "gt": {
+     "FG": 4,
+     "NP": 4,
+     "LO": 1,
+     "P_O": 1,
+     "V_Y_W": 2,
+     "K_N": 1
+    },
+    "det": {
+     "FG": 4,
+     "K_N": 1,
+     "P_O": 1,
+     "NP": 5,
+     "V_Y_W": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"NP\", \"FG\", \"V_Y_W\", \"K_N\", \"P_O\"],\n  \"dominant\": \"NP\",\n  \"count\": 13\n}\n```"
+   },
+   {
+    "set_f1": 0.571,
+    "dom_ok": true,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200037.png",
+    "gt": {
+     "MP": 4,
+     "V_Y_W": 2,
+     "NP": 2
+    },
+    "det": {
+     "MP": 4,
+     "V_Y_W": 2,
+     "LO": 2,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"V_Y_W\", \"LO\", \"CB\"],\n  \"dominant\": \"MP\",\n  \"count\": 9\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": false,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200036.png",
+    "gt": {
+     "NP": 2,
+     "CB": 1,
+     "FG": 2,
+     "MP": 2,
+     "LO": 2,
+     "V_Y_W": 1,
+     "K_N": 1
+    },
+    "det": {
+     "FG": 2,
+     "CB": 1,
+     "MP": 2,
+     "K_N": 1,
+     "NP": 2,
+     "V_Y_W": 1,
+     "LO": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"MP\", \"NP\", \"LO\", \"CB\", \"K_N\", \"V_Y_W\"],\n  \"dominant\": \"FG\",\n  \"count\": 11\n}\n```"
+   },
+   {
+    "set_f1": 0.667,
+    "dom_ok": false,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200092.png",
+    "gt": {
+     "K_N": 1,
+     "LO": 2,
+     "NP": 1,
+     "FG": 1
+    },
+    "det": {
+     "FG": 1,
+     "K_N": 1,
+     "NP": 2,
+     "P_O": 1,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"NP\", \"FG\", \"K_N\", \"P_O\", \"CB\"],\n  \"dominant\": \"NP\",\n  \"count\": 6\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200187.png",
+    "gt": {
+     "P_O": 5,
+     "NP": 4,
+     "CB": 2,
+     "V_Y_W": 1,
+     "K_N": 2,
+     "MP": 1,
+     "LO": 2
+    },
+    "det": {
+     "CB": 2,
+     "MP": 1,
+     "K_N": 2,
+     "P_O": 5,
+     "V_Y_W": 1,
+     "NP": 4,
+     "LO": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"P_O\", \"NP\", \"CB\", \"K_N\", \"LO\", \"MP\", \"V_Y_W\"],\n  \"dominant\": \"P_O\",\n  \"count\": 17\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": false,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200205.png",
+    "gt": {
+     "NP": 5,
+     "P_O": 3,
+     "V_Y_W": 2,
+     "MP": 3,
+     "LO": 3,
+     "FG": 1,
+     "K_N": 1
+    },
+    "det": {
+     "MP": 3,
+     "FG": 1,
+     "K_N": 1,
+     "V_Y_W": 2,
+     "P_O": 3,
+     "LO": 4,
+     "NP": 4
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"LO\", \"NP\", \"MP\", \"P_O\", \"V_Y_W\", \"FG\", \"K_N\"],\n  \"dominant\": \"LO\",\n  \"count\": 18\n}\n```"
+   },
+   {
+    "set_f1": 0.923,
+    "dom_ok": true,
+    "count_abs_err": 2,
+    "count_within_2": true,
+    "tile": "scene/200446.png",
+    "gt": {
+     "NP": 2,
+     "P_O": 2,
+     "LO": 2,
+     "FG": 1,
+     "MP": 1,
+     "V_Y_W": 1
+    },
+    "det": {
+     "MP": 1,
+     "FG": 1,
+     "NP": 4,
+     "P_O": 2,
+     "LO": 1,
+     "V_Y_W": 1,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"NP\", \"P_O\", \"MP\", \"FG\", \"LO\", \"V_Y_W\", \"CB\"],\n  \"dominant\": \"NP\",\n  \"count\": 11\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 3,
+    "count_within_2": true,
+    "tile": "scene/200525.png",
+    "gt": {
+     "P_O": 2,
+     "MP": 3,
+     "CB": 2,
+     "V_Y_W": 2,
+     "K_N": 1,
+     "LO": 2,
+     "NP": 1
+    },
+    "det": {
+     "MP": 3,
+     "CB": 4,
+     "P_O": 2,
+     "NP": 3,
+     "K_N": 1,
+     "V_Y_W": 2,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"NP\", \"P_O\", \"V_Y_W\", \"K_N\", \"FG\"],\n  \"dominant\": \"CB\",\n  \"count\": 16\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200026.png",
+    "gt": {
+     "LO": 4,
+     "FG": 4,
+     "V_Y_W": 1
+    },
+    "det": {
+     "FG": 4,
+     "NP": 2,
+     "V_Y_W": 1,
+     "LO": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"NP\", \"LO\", \"V_Y_W\"],\n  \"dominant\": \"FG\",\n  \"count\": 9\n}\n```"
+   },
+   {
+    "set_f1": 0.909,
+    "dom_ok": false,
+    "count_abs_err": 5,
+    "count_within_2": false,
+    "tile": "scene/200492.png",
+    "gt": {
+     "FG": 1,
+     "MP": 2,
+     "NP": 2,
+     "LO": 1,
+     "P_O": 1
+    },
+    "det": {
+     "FG": 3,
+     "MP": 3,
+     "NP": 2,
+     "P_O": 1,
+     "LO": 1,
+     "CB": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"MP\", \"NP\", \"CB\", \"P_O\", \"LO\"],\n  \"dominant\": \"FG\",\n  \"count\": 12\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200167.png",
+    "gt": {
+     "V_Y_W": 3,
+     "NP": 3,
+     "FG": 6,
+     "LO": 2,
+     "K_N": 1,
+     "CB": 2
+    },
+    "det": {
+     "FG": 6,
+     "CB": 2,
+     "K_N": 1,
+     "NP": 4,
+     "V_Y_W": 2,
+     "LO": 3
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"NP\", \"LO\", \"CB\", \"V_Y_W\", \"K_N\"],\n  \"dominant\": \"FG\",\n  \"count\": 18\n}\n```"
+   },
+   {
+    "set_f1": 0.4,
+    "dom_ok": false,
+    "count_abs_err": 3,
+    "count_within_2": false,
+    "tile": "scene/200622.png",
+    "gt": {
+     "NP": 1
+    },
+    "det": {
+     "LO": 1,
+     "NP": 1,
+     "CB": 1,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"LO\", \"NP\", \"CB\", \"FG\"],\n  \"dominant\": \"LO\",\n  \"count\": 4\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 4,
+    "count_within_2": false,
+    "tile": "scene/200563.png",
+    "gt": {
+     "NP": 1,
+     "P_O": 3,
+     "V_Y_W": 1,
+     "K_N": 2,
+     "LO": 3,
+     "FG": 3,
+     "CB": 1
+    },
+    "det": {
+     "FG": 4,
+     "CB": 2,
+     "LO": 3,
+     "K_N": 2,
+     "P_O": 3,
+     "NP": 2,
+     "V_Y_W": 1,
+     "MP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"LO\", \"P_O\", \"CB\", \"K_N\", \"NP\", \"V_Y_W\", \"MP\"],\n  \"dominant\": \"FG\",\n  \"count\": 18\n}\n```"
+   },
+   {
+    "set_f1": 0.833,
+    "dom_ok": false,
+    "count_abs_err": 4,
+    "count_within_2": false,
+    "tile": "scene/200606.png",
+    "gt": {
+     "FG": 1,
+     "K_N": 1,
+     "V_Y_W": 1,
+     "NP": 1,
+     "CB": 1,
+     "LO": 1
+    },
+    "det": {
+     "FG": 1,
+     "K_N": 1,
+     "LO": 2,
+     "V_Y_W": 2,
+     "CB": 3,
+     "MP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"LO\", \"V_Y_W\", \"FG\", \"K_N\", \"MP\"],\n  \"dominant\": \"CB\",\n  \"count\": 10\n}\n```"
+   },
+   {
+    "set_f1": 0.4,
+    "dom_ok": true,
+    "count_abs_err": 7,
+    "count_within_2": false,
+    "tile": "scene/200838.png",
+    "gt": {
+     "CB": 1,
+     "LO": 1
+    },
+    "det": {
+     "CB": 7,
+     "NP": 1,
+     "P_O": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"NP\", \"P_O\"],\n  \"dominant\": \"CB\",\n  \"count\": 9\n}\n```"
+   },
+   {
+    "set_f1": 0.0,
+    "dom_ok": false,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200367.png",
+    "gt": {
+     "MP": 1
+    },
+    "det": {
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\"],\n  \"dominant\": \"CB\",\n  \"count\": 1\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200188.png",
+    "gt": {
+     "CB": 4,
+     "V_Y_W": 1,
+     "FG": 1,
+     "LO": 1,
+     "P_O": 2,
+     "NP": 1
+    },
+    "det": {
+     "FG": 1,
+     "CB": 4,
+     "NP": 1,
+     "P_O": 2,
+     "V_Y_W": 1,
+     "LO": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"P_O\", \"FG\", \"NP\", \"V_Y_W\", \"LO\"],\n  \"dominant\": \"CB\",\n  \"count\": 10\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": false,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200400.png",
+    "gt": {
+     "FG": 2,
+     "MP": 3,
+     "NP": 2,
+     "K_N": 2,
+     "CB": 2,
+     "V_Y_W": 3,
+     "LO": 2,
+     "P_O": 2
+    },
+    "det": {
+     "FG": 2,
+     "CB": 3,
+     "MP": 3,
+     "NP": 1,
+     "K_N": 2,
+     "LO": 3,
+     "V_Y_W": 3,
+     "P_O": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"LO\", \"V_Y_W\", \"FG\", \"K_N\", \"P_O\", \"NP\"],\n  \"dominant\": \"CB\",\n  \"count\": 19\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": false,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200516.png",
+    "gt": {
+     "MP": 1,
+     "LO": 1,
+     "NP": 2,
+     "K_N": 2
+    },
+    "det": {
+     "MP": 2,
+     "LO": 2,
+     "K_N": 2,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"LO\", \"K_N\", \"NP\"],\n  \"dominant\": \"MP\",\n  \"count\": 5\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": true,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200243.png",
+    "gt": {
+     "NP": 2,
+     "FG": 2,
+     "MP": 1,
+     "LO": 1
+    },
+    "det": {
+     "FG": 2,
+     "MP": 2,
+     "NP": 3
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"NP\", \"FG\", \"MP\"],\n  \"dominant\": \"NP\",\n  \"count\": 7\n}\n```"
+   },
+   {
+    "set_f1": 0.923,
+    "dom_ok": false,
+    "count_abs_err": 5,
+    "count_within_2": false,
+    "tile": "scene/200697.png",
+    "gt": {
+     "LO": 4,
+     "V_Y_W": 1,
+     "MP": 2,
+     "FG": 2,
+     "NP": 1,
+     "CB": 3,
+     "P_O": 1
+    },
+    "det": {
+     "FG": 7,
+     "CB": 3,
+     "MP": 2,
+     "LO": 5,
+     "V_Y_W": 1,
+     "P_O": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"LO\", \"CB\", \"MP\", \"V_Y_W\", \"P_O\"],\n  \"dominant\": \"FG\",\n  \"count\": 19\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200759.png",
+    "gt": {
+     "LO": 3,
+     "FG": 2,
+     "V_Y_W": 3,
+     "NP": 1,
+     "MP": 4,
+     "P_O": 1,
+     "CB": 1,
+     "K_N": 1
+    },
+    "det": {
+     "FG": 2,
+     "CB": 2,
+     "V_Y_W": 3,
+     "MP": 4,
+     "P_O": 1,
+     "NP": 2,
+     "LO": 2,
+     "K_N": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"V_Y_W\", \"FG\", \"CB\", \"NP\", \"LO\", \"P_O\", \"K_N\"],\n  \"dominant\": \"MP\",\n  \"count\": 17\n}\n```"
+   },
+   {
+    "set_f1": 0.4,
+    "dom_ok": false,
+    "count_abs_err": 7,
+    "count_within_2": false,
+    "tile": "scene/200008.png",
+    "gt": {
+     "FG": 2
+    },
+    "det": {
+     "FG": 2,
+     "CB": 5,
+     "LO": 1,
+     "MP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"FG\", \"LO\", \"MP\"],\n  \"dominant\": \"CB\",\n  \"count\": 9\n}\n```"
+   },
+   {
+    "set_f1": 0.8,
+    "dom_ok": false,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200657.png",
+    "gt": {
+     "MP": 1,
+     "FG": 1
+    },
+    "det": {
+     "FG": 1,
+     "MP": 1,
+     "V_Y_W": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"MP\", \"V_Y_W\"],\n  \"dominant\": \"V_Y_W\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 18,
+    "count_within_2": false,
+    "tile": "scene/200693.png",
+    "gt": {
+     "MP": 3,
+     "P_O": 3,
+     "LO": 1,
+     "CB": 3,
+     "V_Y_W": 1,
+     "K_N": 1
+    },
+    "det": {
+     "MP": 6,
+     "K_N": 1,
+     "CB": 8,
+     "P_O": 3,
+     "V_Y_W": 1,
+     "LO": 2,
+     "FG": 8,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"FG\", \"MP\", \"P_O\", \"LO\", \"K_N\", \"V_Y_W\", \"NP\"],\n  \"dominant\": \"CB\",\n  \"count\": 30\n}\n```"
+   },
+   {
+    "set_f1": 0.8,
+    "dom_ok": true,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200137.png",
+    "gt": {
+     "K_N": 1,
+     "V_Y_W": 3,
+     "CB": 1
+    },
+    "det": {
+     "K_N": 1,
+     "V_Y_W": 3
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"V_Y_W\", \"K_N\"],\n  \"dominant\": \"V_Y_W\",\n  \"count\": 4\n}\n```"
+   },
+   {
+    "set_f1": 0.727,
+    "dom_ok": false,
+    "count_abs_err": 21,
+    "count_within_2": false,
+    "tile": "scene/200599.png",
+    "gt": {
+     "V_Y_W": 1,
+     "NP": 4,
+     "LO": 1,
+     "MP": 2
+    },
+    "det": {
+     "LO": 4,
+     "MP": 7,
+     "V_Y_W": 1,
+     "NP": 1,
+     "CB": 9,
+     "FG": 5,
+     "P_O": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"LO\", \"P_O\", \"V_Y_W\", \"NP\"],\n  \"dominant\": \"CB\",\n  \"count\": 29\n}\n```"
+   },
+   {
+    "set_f1": 0.571,
+    "dom_ok": false,
+    "count_abs_err": 12,
+    "count_within_2": false,
+    "tile": "scene/200832.png",
+    "gt": {
+     "K_N": 2,
+     "V_Y_W": 1
+    },
+    "det": {
+     "K_N": 2,
+     "V_Y_W": 1,
+     "MP": 4,
+     "CB": 7,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"K_N\", \"V_Y_W\", \"FG\"],\n  \"dominant\": \"CB\",\n  \"count\": 15\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": false,
+    "count_abs_err": 4,
+    "count_within_2": false,
+    "tile": "scene/200293.png",
+    "gt": {
+     "V_Y_W": 4,
+     "LO": 2,
+     "NP": 2,
+     "MP": 3,
+     "FG": 1,
+     "P_O": 2
+    },
+    "det": {
+     "MP": 4,
+     "FG": 2,
+     "V_Y_W": 4,
+     "P_O": 3,
+     "NP": 4,
+     "LO": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"V_Y_W\", \"NP\", \"P_O\", \"FG\", \"LO\"],\n  \"dominant\": \"MP\",\n  \"count\": 18\n}\n```"
+   },
+   {
+    "set_f1": 0.923,
+    "dom_ok": false,
+    "count_abs_err": 12,
+    "count_within_2": false,
+    "tile": "scene/200795.png",
+    "gt": {
+     "FG": 3,
+     "NP": 5,
+     "LO": 2,
+     "V_Y_W": 1,
+     "P_O": 3,
+     "CB": 1
+    },
+    "det": {
+     "FG": 6,
+     "NP": 5,
+     "V_Y_W": 1,
+     "P_O": 5,
+     "CB": 5,
+     "LO": 2,
+     "MP": 3
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"NP\", \"P_O\", \"CB\", \"MP\", \"LO\", \"V_Y_W\"],\n  \"dominant\": \"FG\",\n  \"count\": 27\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": true,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200135.png",
+    "gt": {
+     "K_N": 5,
+     "V_Y_W": 2,
+     "CB": 1,
+     "P_O": 2,
+     "FG": 2,
+     "MP": 1,
+     "LO": 2
+    },
+    "det": {
+     "FG": 3,
+     "CB": 1,
+     "K_N": 5,
+     "P_O": 2,
+     "V_Y_W": 2,
+     "NP": 2,
+     "MP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"K_N\", \"FG\", \"P_O\", \"V_Y_W\", \"NP\", \"CB\", \"MP\"],\n  \"dominant\": \"K_N\",\n  \"count\": 16\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200183.png",
+    "gt": {
+     "MP": 3,
+     "K_N": 1,
+     "P_O": 2,
+     "V_Y_W": 2,
+     "FG": 2,
+     "CB": 2,
+     "LO": 2,
+     "NP": 1
+    },
+    "det": {
+     "FG": 2,
+     "MP": 3,
+     "CB": 2,
+     "K_N": 1,
+     "V_Y_W": 2,
+     "P_O": 2,
+     "NP": 2,
+     "LO": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"FG\", \"CB\", \"V_Y_W\", \"P_O\", \"NP\", \"K_N\", \"LO\"],\n  \"dominant\": \"MP\",\n  \"count\": 15\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": false,
+    "count_abs_err": 13,
+    "count_within_2": false,
+    "tile": "scene/200659.png",
+    "gt": {
+     "V_Y_W": 1,
+     "P_O": 2,
+     "CB": 2,
+     "MP": 1,
+     "NP": 1,
+     "FG": 1,
+     "LO": 1
+    },
+    "det": {
+     "FG": 9,
+     "MP": 3,
+     "CB": 2,
+     "LO": 2,
+     "NP": 2,
+     "P_O": 2,
+     "V_Y_W": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"MP\", \"CB\", \"LO\", \"NP\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"FG\",\n  \"count\": 22\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200289.png",
+    "gt": {
+     "LO": 6,
+     "CB": 3,
+     "NP": 1,
+     "P_O": 1,
+     "FG": 1,
+     "V_Y_W": 2
+    },
+    "det": {
+     "CB": 3,
+     "FG": 1,
+     "LO": 5,
+     "V_Y_W": 2,
+     "P_O": 1,
+     "NP": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"LO\", \"CB\", \"V_Y_W\", \"NP\", \"FG\", \"P_O\"],\n  \"dominant\": \"LO\",\n  \"count\": 14\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 12,
+    "count_within_2": false,
+    "tile": "scene/200843.png",
+    "gt": {
+     "LO": 3,
+     "K_N": 3,
+     "NP": 4,
+     "P_O": 1,
+     "CB": 1,
+     "V_Y_W": 3,
+     "MP": 2
+    },
+    "det": {
+     "P_O": 2,
+     "MP": 4,
+     "K_N": 3,
+     "NP": 5,
+     "V_Y_W": 4,
+     "LO": 2,
+     "CB": 8,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"NP\", \"MP\", \"V_Y_W\", \"K_N\", \"P_O\", \"LO\", \"FG\"],\n  \"dominant\": \"CB\",\n  \"count\": 29\n}\n```"
+   },
+   {
+    "set_f1": 0.444,
+    "dom_ok": false,
+    "count_abs_err": 22,
+    "count_within_2": false,
+    "tile": "scene/200829.png",
+    "gt": {
+     "NP": 1,
+     "K_N": 2
+    },
+    "det": {
+     "K_N": 2,
+     "LO": 3,
+     "CB": 14,
+     "V_Y_W": 1,
+     "FG": 2,
+     "MP": 2,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"LO\", \"K_N\", \"FG\", \"MP\", \"V_Y_W\", \"NP\"],\n  \"dominant\": \"CB\",\n  \"count\": 25\n}\n```"
+   },
+   {
+    "set_f1": 0.923,
+    "dom_ok": false,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200332.png",
+    "gt": {
+     "P_O": 2,
+     "CB": 2,
+     "MP": 1,
+     "NP": 1,
+     "LO": 1,
+     "FG": 2,
+     "K_N": 1
+    },
+    "det": {
+     "CB": 2,
+     "FG": 2,
+     "MP": 1,
+     "K_N": 1,
+     "NP": 2,
+     "P_O": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"FG\", \"NP\", \"P_O\", \"MP\", \"K_N\"],\n  \"dominant\": \"CB\",\n  \"count\": 10\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": false,
+    "count_abs_err": 3,
+    "count_within_2": false,
+    "tile": "scene/200095.png",
+    "gt": {
+     "NP": 1,
+     "V_Y_W": 2,
+     "LO": 1,
+     "FG": 1,
+     "CB": 1,
+     "K_N": 1
+    },
+    "det": {
+     "CB": 2,
+     "K_N": 1,
+     "LO": 1,
+     "FG": 3,
+     "V_Y_W": 2,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"CB\", \"V_Y_W\", \"K_N\", \"LO\", \"NP\"],\n  \"dominant\": \"FG\",\n  \"count\": 10\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": false,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200310.png",
+    "gt": {
+     "MP": 2,
+     "NP": 2,
+     "FG": 3,
+     "CB": 3,
+     "K_N": 4,
+     "LO": 3,
+     "V_Y_W": 2,
+     "P_O": 1
+    },
+    "det": {
+     "FG": 4,
+     "MP": 3,
+     "CB": 3,
+     "K_N": 4,
+     "LO": 2,
+     "NP": 2,
+     "V_Y_W": 2,
+     "P_O": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"K_N\", \"MP\", \"CB\", \"LO\", \"NP\", \"V_Y_W\", \"P_O\"],\n  \"dominant\": \"FG\",\n  \"count\": 21\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 8,
+    "count_within_2": false,
+    "tile": "scene/200733.png",
+    "gt": {
+     "LO": 4,
+     "CB": 3,
+     "FG": 3,
+     "V_Y_W": 4,
+     "K_N": 1,
+     "MP": 2,
+     "P_O": 2
+    },
+    "det": {
+     "FG": 5,
+     "CB": 5,
+     "P_O": 4,
+     "NP": 2,
+     "MP": 4,
+     "LO": 2,
+     "K_N": 1,
+     "V_Y_W": 4
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"CB\", \"P_O\", \"MP\", \"V_Y_W\", \"NP\", \"LO\", \"K_N\"],\n  \"dominant\": \"FG\",\n  \"count\": 27\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200297.png",
+    "gt": {
+     "MP": 5,
+     "P_O": 2,
+     "K_N": 2,
+     "V_Y_W": 1,
+     "NP": 1,
+     "CB": 1,
+     "FG": 1
+    },
+    "det": {
+     "FG": 2,
+     "MP": 5,
+     "K_N": 2,
+     "CB": 1,
+     "P_O": 2,
+     "V_Y_W": 1,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"FG\", \"K_N\", \"P_O\", \"CB\", \"V_Y_W\", \"NP\"],\n  \"dominant\": \"MP\",\n  \"count\": 14\n}\n```"
+   },
+   {
+    "set_f1": 0.4,
+    "dom_ok": true,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200526.png",
+    "gt": {
+     "MP": 3,
+     "LO": 1
+    },
+    "det": {
+     "MP": 3,
+     "NP": 1,
+     "P_O": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"NP\", \"P_O\"],\n  \"dominant\": \"MP\",\n  \"count\": 5\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200226.png",
+    "gt": {
+     "V_Y_W": 6,
+     "CB": 2,
+     "P_O": 2,
+     "K_N": 2,
+     "NP": 2,
+     "LO": 2,
+     "MP": 1,
+     "FG": 2
+    },
+    "det": {
+     "FG": 3,
+     "CB": 2,
+     "MP": 1,
+     "K_N": 2,
+     "P_O": 2,
+     "NP": 2,
+     "V_Y_W": 6,
+     "LO": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"V_Y_W\", \"FG\", \"CB\", \"K_N\", \"P_O\", \"NP\", \"LO\", \"MP\"],\n  \"dominant\": \"V_Y_W\",\n  \"count\": 20\n}\n```"
+   },
+   {
+    "set_f1": 0.923,
+    "dom_ok": true,
+    "count_abs_err": 3,
+    "count_within_2": true,
+    "tile": "scene/200696.png",
+    "gt": {
+     "P_O": 7,
+     "V_Y_W": 1,
+     "FG": 1,
+     "CB": 2,
+     "LO": 4,
+     "NP": 2,
+     "MP": 2
+    },
+    "det": {
+     "CB": 2,
+     "FG": 2,
+     "MP": 3,
+     "P_O": 7,
+     "LO": 7,
+     "V_Y_W": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"P_O\", \"LO\", \"MP\", \"CB\", \"FG\", \"V_Y_W\"],\n  \"dominant\": \"P_O\",\n  \"count\": 22\n}\n```"
+   },
+   {
+    "set_f1": 0.923,
+    "dom_ok": false,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200049.png",
+    "gt": {
+     "LO": 1,
+     "P_O": 2,
+     "CB": 1,
+     "MP": 2,
+     "V_Y_W": 1,
+     "NP": 1
+    },
+    "det": {
+     "MP": 2,
+     "CB": 1,
+     "NP": 1,
+     "LO": 1,
+     "P_O": 2,
+     "V_Y_W": 1,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"P_O\", \"CB\", \"NP\", \"LO\", \"V_Y_W\", \"FG\"],\n  \"dominant\": \"MP\",\n  \"count\": 9\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 30,
+    "count_within_2": false,
+    "tile": "scene/200635.png",
+    "gt": {
+     "LO": 5,
+     "MP": 3,
+     "V_Y_W": 2,
+     "K_N": 1,
+     "P_O": 4,
+     "NP": 2,
+     "FG": 1
+    },
+    "det": {
+     "FG": 6,
+     "MP": 6,
+     "P_O": 4,
+     "NP": 4,
+     "LO": 8,
+     "K_N": 1,
+     "V_Y_W": 2,
+     "CB": 17
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"LO\", \"FG\", \"MP\", \"P_O\", \"NP\", \"V_Y_W\", \"K_N\"],\n  \"dominant\": \"CB\",\n  \"count\": 48\n}\n```"
+   },
+   {
+    "set_f1": 0.8,
+    "dom_ok": false,
+    "count_abs_err": 6,
+    "count_within_2": false,
+    "tile": "scene/200409.png",
+    "gt": {
+     "FG": 1,
+     "K_N": 1,
+     "V_Y_W": 1,
+     "P_O": 1
+    },
+    "det": {
+     "FG": 1,
+     "K_N": 1,
+     "MP": 2,
+     "P_O": 1,
+     "V_Y_W": 2,
+     "CB": 3
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"V_Y_W\", \"FG\", \"K_N\", \"P_O\"],\n  \"dominant\": \"CB\",\n  \"count\": 10\n}\n```"
+   },
+   {
+    "set_f1": 0.889,
+    "dom_ok": true,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200473.png",
+    "gt": {
+     "FG": 1,
+     "LO": 1,
+     "V_Y_W": 2,
+     "MP": 1
+    },
+    "det": {
+     "FG": 1,
+     "MP": 1,
+     "NP": 1,
+     "V_Y_W": 2,
+     "LO": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"V_Y_W\", \"FG\", \"MP\", \"NP\", \"LO\"],\n  \"dominant\": \"V_Y_W\",\n  \"count\": 6\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200112.png",
+    "gt": {
+     "LO": 2,
+     "K_N": 2,
+     "V_Y_W": 3,
+     "FG": 4,
+     "P_O": 1,
+     "MP": 3,
+     "NP": 1
+    },
+    "det": {
+     "FG": 4,
+     "MP": 3,
+     "P_O": 1,
+     "V_Y_W": 3,
+     "NP": 2,
+     "K_N": 2,
+     "LO": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"MP\", \"V_Y_W\", \"NP\", \"K_N\", \"P_O\", \"LO\"],\n  \"dominant\": \"FG\",\n  \"count\": 16\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": false,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200329.png",
+    "gt": {
+     "CB": 2,
+     "NP": 1,
+     "MP": 1,
+     "V_Y_W": 2,
+     "LO": 3,
+     "K_N": 1
+    },
+    "det": {
+     "CB": 2,
+     "MP": 1,
+     "V_Y_W": 2,
+     "LO": 2,
+     "K_N": 1,
+     "NP": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"V_Y_W\", \"LO\", \"NP\", \"MP\", \"K_N\"],\n  \"dominant\": \"CB\",\n  \"count\": 10\n}\n```"
+   },
+   {
+    "set_f1": 0.923,
+    "dom_ok": false,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200081.png",
+    "gt": {
+     "LO": 3,
+     "MP": 2,
+     "CB": 1,
+     "FG": 1,
+     "P_O": 1,
+     "V_Y_W": 1
+    },
+    "det": {
+     "FG": 1,
+     "MP": 2,
+     "NP": 2,
+     "LO": 1,
+     "V_Y_W": 1,
+     "P_O": 1,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"NP\", \"FG\", \"LO\", \"V_Y_W\", \"P_O\", \"CB\"],\n  \"dominant\": \"MP\",\n  \"count\": 9\n}\n```"
+   },
+   {
+    "set_f1": 0.909,
+    "dom_ok": false,
+    "count_abs_err": 3,
+    "count_within_2": false,
+    "tile": "scene/200485.png",
+    "gt": {
+     "V_Y_W": 2,
+     "NP": 2,
+     "LO": 1,
+     "P_O": 1,
+     "CB": 1
+    },
+    "det": {
+     "CB": 3,
+     "NP": 2,
+     "V_Y_W": 2,
+     "LO": 1,
+     "P_O": 1,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"NP\", \"V_Y_W\", \"LO\", \"P_O\", \"FG\"],\n  \"dominant\": \"CB\",\n  \"count\": 10\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200254.png",
+    "gt": {
+     "MP": 1,
+     "CB": 1,
+     "FG": 1
+    },
+    "det": {
+     "MP": 1,
+     "FG": 1,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"FG\", \"CB\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.75,
+    "dom_ok": true,
+    "count_abs_err": 2,
+    "count_within_2": true,
+    "tile": "scene/200712.png",
+    "gt": {
+     "LO": 2,
+     "FG": 1,
+     "NP": 2
+    },
+    "det": {
+     "FG": 1,
+     "LO": 2,
+     "NP": 2,
+     "P_O": 1,
+     "MP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"LO\", \"NP\", \"FG\", \"P_O\", \"MP\"],\n  \"dominant\": \"LO\",\n  \"count\": 7\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200546.png",
+    "gt": {
+     "LO": 6,
+     "CB": 3,
+     "V_Y_W": 2,
+     "MP": 4,
+     "P_O": 1,
+     "K_N": 1,
+     "NP": 2
+    },
+    "det": {
+     "MP": 4,
+     "CB": 3,
+     "NP": 4,
+     "K_N": 1,
+     "P_O": 2,
+     "V_Y_W": 2,
+     "LO": 3,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"NP\", \"CB\", \"LO\", \"P_O\", \"V_Y_W\", \"K_N\", \"FG\"],\n  \"dominant\": \"MP\",\n  \"count\": 20\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200536.png",
+    "gt": {
+     "FG": 1,
+     "CB": 3,
+     "P_O": 3,
+     "V_Y_W": 5,
+     "K_N": 2,
+     "MP": 2,
+     "NP": 2,
+     "LO": 1
+    },
+    "det": {
+     "FG": 1,
+     "CB": 3,
+     "MP": 2,
+     "K_N": 2,
+     "P_O": 3,
+     "V_Y_W": 5,
+     "NP": 1,
+     "LO": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"V_Y_W\", \"CB\", \"P_O\", \"MP\", \"K_N\", \"LO\", \"FG\", \"NP\"],\n  \"dominant\": \"V_Y_W\",\n  \"count\": 19\n}\n```"
+   },
+   {
+    "set_f1": 0.923,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200315.png",
+    "gt": {
+     "MP": 2,
+     "K_N": 2,
+     "V_Y_W": 2,
+     "P_O": 1,
+     "CB": 1,
+     "LO": 1,
+     "NP": 1
+    },
+    "det": {
+     "MP": 2,
+     "CB": 1,
+     "V_Y_W": 2,
+     "K_N": 2,
+     "NP": 1,
+     "LO": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"V_Y_W\", \"K_N\", \"LO\", \"CB\", \"NP\"],\n  \"dominant\": \"MP\",\n  \"count\": 10\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200509.png",
+    "gt": {
+     "CB": 8,
+     "NP": 3,
+     "K_N": 3,
+     "V_Y_W": 2,
+     "LO": 1,
+     "FG": 2,
+     "MP": 1
+    },
+    "det": {
+     "FG": 2,
+     "CB": 8,
+     "K_N": 3,
+     "NP": 3,
+     "V_Y_W": 2,
+     "LO": 1,
+     "MP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"K_N\", \"NP\", \"FG\", \"V_Y_W\", \"LO\", \"MP\"],\n  \"dominant\": \"CB\",\n  \"count\": 20\n}\n```"
+   },
+   {
+    "set_f1": 0.727,
+    "dom_ok": true,
+    "count_abs_err": 2,
+    "count_within_2": true,
+    "tile": "scene/200164.png",
+    "gt": {
+     "V_Y_W": 1,
+     "LO": 2,
+     "FG": 1,
+     "P_O": 1,
+     "MP": 1
+    },
+    "det": {
+     "FG": 1,
+     "MP": 1,
+     "P_O": 1,
+     "LO": 2,
+     "NP": 1,
+     "CB": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"LO\", \"CB\", \"FG\", \"MP\", \"P_O\", \"NP\"],\n  \"dominant\": \"LO\",\n  \"count\": 8\n}\n```"
+   },
+   {
+    "set_f1": 0.6,
+    "dom_ok": true,
+    "count_abs_err": 4,
+    "count_within_2": false,
+    "tile": "scene/200609.png",
+    "gt": {
+     "V_Y_W": 1,
+     "P_O": 2,
+     "MP": 1,
+     "NP": 1
+    },
+    "det": {
+     "MP": 1,
+     "P_O": 2,
+     "V_Y_W": 1,
+     "LO": 1,
+     "FG": 2,
+     "CB": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"P_O\", \"FG\", \"CB\", \"MP\", \"V_Y_W\", \"LO\"],\n  \"dominant\": \"P_O\",\n  \"count\": 9\n}\n```"
+   },
+   {
+    "set_f1": 0.923,
+    "dom_ok": true,
+    "count_abs_err": 3,
+    "count_within_2": true,
+    "tile": "scene/200071.png",
+    "gt": {
+     "LO": 4,
+     "FG": 1,
+     "NP": 2,
+     "P_O": 2,
+     "K_N": 2,
+     "MP": 1
+    },
+    "det": {
+     "FG": 1,
+     "MP": 1,
+     "K_N": 2,
+     "LO": 5,
+     "P_O": 3,
+     "CB": 2,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"LO\", \"P_O\", \"K_N\", \"CB\", \"FG\", \"MP\", \"NP\"],\n  \"dominant\": \"LO\",\n  \"count\": 15\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200052.png",
+    "gt": {
+     "LO": 3,
+     "MP": 5,
+     "K_N": 2,
+     "V_Y_W": 1,
+     "CB": 1,
+     "FG": 4
+    },
+    "det": {
+     "FG": 4,
+     "CB": 1,
+     "MP": 5,
+     "K_N": 2,
+     "LO": 3,
+     "V_Y_W": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"FG\", \"LO\", \"K_N\", \"CB\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 16\n}\n```"
+   },
+   {
+    "set_f1": 0.889,
+    "dom_ok": true,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200571.png",
+    "gt": {
+     "NP": 1,
+     "K_N": 2,
+     "FG": 1,
+     "MP": 1
+    },
+    "det": {
+     "FG": 1,
+     "MP": 1,
+     "K_N": 2,
+     "NP": 1,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"K_N\", \"FG\", \"MP\", \"NP\", \"CB\"],\n  \"dominant\": \"K_N\",\n  \"count\": 6\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200197.png",
+    "gt": {
+     "CB": 3,
+     "V_Y_W": 3,
+     "LO": 3,
+     "FG": 5,
+     "NP": 1,
+     "P_O": 1,
+     "K_N": 2
+    },
+    "det": {
+     "FG": 5,
+     "CB": 3,
+     "K_N": 2,
+     "V_Y_W": 3,
+     "LO": 3,
+     "P_O": 1,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"CB\", \"V_Y_W\", \"LO\", \"K_N\", \"P_O\", \"NP\"],\n  \"dominant\": \"FG\",\n  \"count\": 18\n}\n```"
+   },
+   {
+    "set_f1": 0.667,
+    "dom_ok": false,
+    "count_abs_err": 4,
+    "count_within_2": false,
+    "tile": "scene/200670.png",
+    "gt": {
+     "P_O": 2,
+     "CB": 2
+    },
+    "det": {
+     "CB": 3,
+     "P_O": 2,
+     "NP": 1,
+     "MP": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"P_O\", \"MP\", \"NP\"],\n  \"dominant\": \"CB\",\n  \"count\": 8\n}\n```"
+   },
+   {
+    "set_f1": 0.8,
+    "dom_ok": false,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200251.png",
+    "gt": {
+     "V_Y_W": 1,
+     "P_O": 1
+    },
+    "det": {
+     "P_O": 1,
+     "V_Y_W": 1,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"P_O\", \"V_Y_W\", \"CB\"],\n  \"dominant\": \"CB\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 5,
+    "count_within_2": false,
+    "tile": "scene/200756.png",
+    "gt": {
+     "K_N": 2,
+     "NP": 2,
+     "P_O": 4,
+     "FG": 5,
+     "MP": 1,
+     "V_Y_W": 2,
+     "LO": 2,
+     "CB": 1
+    },
+    "det": {
+     "FG": 6,
+     "MP": 5,
+     "CB": 1,
+     "P_O": 4,
+     "LO": 1,
+     "K_N": 2,
+     "NP": 3,
+     "V_Y_W": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"MP\", \"P_O\", \"NP\", \"K_N\", \"V_Y_W\", \"CB\", \"LO\"],\n  \"dominant\": \"FG\",\n  \"count\": 24\n}\n```"
+   },
+   {
+    "set_f1": 0.727,
+    "dom_ok": false,
+    "count_abs_err": 47,
+    "count_within_2": false,
+    "tile": "scene/200827.png",
+    "gt": {
+     "MP": 1,
+     "K_N": 2,
+     "V_Y_W": 2,
+     "FG": 1
+    },
+    "det": {
+     "FG": 10,
+     "K_N": 2,
+     "V_Y_W": 2,
+     "CB": 29,
+     "P_O": 1,
+     "NP": 3,
+     "MP": 6
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"FG\", \"MP\", \"NP\", \"K_N\", \"V_Y_W\", \"P_O\"],\n  \"dominant\": \"CB\",\n  \"count\": 53\n}\n```"
+   },
+   {
+    "set_f1": 0.75,
+    "dom_ok": false,
+    "count_abs_err": 2,
+    "count_within_2": true,
+    "tile": "scene/200097.png",
+    "gt": {
+     "V_Y_W": 1,
+     "K_N": 1,
+     "CB": 1
+    },
+    "det": {
+     "CB": 1,
+     "K_N": 1,
+     "V_Y_W": 1,
+     "P_O": 1,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"K_N\", \"V_Y_W\", \"P_O\", \"FG\"],\n  \"dominant\": \"FG\",\n  \"count\": 5\n}\n```"
+   },
+   {
+    "set_f1": 0.769,
+    "dom_ok": false,
+    "count_abs_err": 3,
+    "count_within_2": false,
+    "tile": "scene/200761.png",
+    "gt": {
+     "LO": 2,
+     "K_N": 2,
+     "MP": 2,
+     "CB": 2,
+     "V_Y_W": 1
+    },
+    "det": {
+     "MP": 2,
+     "CB": 3,
+     "V_Y_W": 1,
+     "LO": 1,
+     "NP": 1,
+     "K_N": 2,
+     "P_O": 1,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"K_N\", \"V_Y_W\", \"LO\", \"NP\", \"P_O\", \"FG\"],\n  \"dominant\": \"CB\",\n  \"count\": 12\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": false,
+    "count_abs_err": 24,
+    "count_within_2": false,
+    "tile": "scene/200769.png",
+    "gt": {
+     "P_O": 2,
+     "FG": 5,
+     "K_N": 5,
+     "MP": 2,
+     "V_Y_W": 2,
+     "CB": 2,
+     "LO": 1
+    },
+    "det": {
+     "FG": 11,
+     "K_N": 5,
+     "V_Y_W": 2,
+     "MP": 15,
+     "P_O": 1,
+     "LO": 3,
+     "CB": 6
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"FG\", \"CB\", \"K_N\", \"LO\", \"V_Y_W\", \"P_O\"],\n  \"dominant\": \"MP\",\n  \"count\": 43\n}\n```"
+   },
+   {
+    "set_f1": 0.769,
+    "dom_ok": false,
+    "count_abs_err": 2,
+    "count_within_2": true,
+    "tile": "scene/200404.png",
+    "gt": {
+     "CB": 2,
+     "V_Y_W": 2,
+     "LO": 2,
+     "K_N": 1,
+     "P_O": 1,
+     "NP": 1
+    },
+    "det": {
+     "CB": 2,
+     "V_Y_W": 2,
+     "K_N": 1,
+     "P_O": 1,
+     "NP": 3,
+     "FG": 1,
+     "MP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"NP\", \"CB\", \"V_Y_W\", \"K_N\", \"P_O\", \"FG\", \"MP\"],\n  \"dominant\": \"NP\",\n  \"count\": 11\n}\n```"
+   },
+   {
+    "set_f1": 0.923,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200553.png",
+    "gt": {
+     "K_N": 1,
+     "FG": 2,
+     "P_O": 2,
+     "NP": 2,
+     "MP": 4,
+     "V_Y_W": 1,
+     "LO": 1
+    },
+    "det": {
+     "FG": 2,
+     "MP": 4,
+     "K_N": 1,
+     "P_O": 2,
+     "V_Y_W": 1,
+     "NP": 3
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"NP\", \"FG\", \"P_O\", \"K_N\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 13\n}\n```"
+   },
+   {
+    "set_f1": 0.889,
+    "dom_ok": true,
+    "count_abs_err": 3,
+    "count_within_2": false,
+    "tile": "scene/200316.png",
+    "gt": {
+     "MP": 2,
+     "K_N": 2,
+     "V_Y_W": 1,
+     "P_O": 1
+    },
+    "det": {
+     "MP": 3,
+     "K_N": 2,
+     "V_Y_W": 1,
+     "P_O": 1,
+     "LO": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"K_N\", \"LO\", \"V_Y_W\", \"P_O\"],\n  \"dominant\": \"MP\",\n  \"count\": 9\n}\n```"
+   },
+   {
+    "set_f1": 0.0,
+    "dom_ok": false,
+    "count_abs_err": 3,
+    "count_within_2": false,
+    "tile": "scene/200142.png",
+    "gt": {
+     "P_O": 1
+    },
+    "det": {
+     "CB": 4
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\"],\n  \"dominant\": \"CB\",\n  \"count\": 4\n}\n```"
+   },
+   {
+    "set_f1": 0.923,
+    "dom_ok": false,
+    "count_abs_err": 4,
+    "count_within_2": false,
+    "tile": "scene/200322.png",
+    "gt": {
+     "FG": 3,
+     "P_O": 3,
+     "V_Y_W": 1,
+     "MP": 1,
+     "NP": 4,
+     "LO": 1
+    },
+    "det": {
+     "FG": 4,
+     "MP": 2,
+     "NP": 3,
+     "P_O": 3,
+     "V_Y_W": 1,
+     "LO": 2,
+     "CB": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"NP\", \"P_O\", \"MP\", \"LO\", \"CB\", \"V_Y_W\"],\n  \"dominant\": \"FG\",\n  \"count\": 17\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200307.png",
+    "gt": {
+     "V_Y_W": 4,
+     "CB": 1,
+     "LO": 1,
+     "NP": 2,
+     "FG": 1,
+     "K_N": 1
+    },
+    "det": {
+     "FG": 1,
+     "CB": 1,
+     "K_N": 1,
+     "V_Y_W": 4,
+     "LO": 1,
+     "NP": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"V_Y_W\", \"NP\", \"FG\", \"CB\", \"K_N\", \"LO\"],\n  \"dominant\": \"V_Y_W\",\n  \"count\": 10\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": false,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200177.png",
+    "gt": {
+     "LO": 2,
+     "P_O": 1,
+     "FG": 2,
+     "MP": 1,
+     "CB": 1,
+     "K_N": 1
+    },
+    "det": {
+     "FG": 2,
+     "MP": 1,
+     "CB": 1,
+     "LO": 2,
+     "K_N": 1,
+     "P_O": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"LO\", \"MP\", \"CB\", \"K_N\", \"P_O\"],\n  \"dominant\": \"FG\",\n  \"count\": 8\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": false,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200578.png",
+    "gt": {
+     "K_N": 2,
+     "CB": 3,
+     "MP": 4,
+     "P_O": 6,
+     "NP": 1,
+     "LO": 3,
+     "FG": 1
+    },
+    "det": {
+     "MP": 5,
+     "FG": 2,
+     "CB": 2,
+     "P_O": 5,
+     "K_N": 2,
+     "NP": 2,
+     "LO": 3
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"P_O\", \"LO\", \"FG\", \"CB\", \"K_N\", \"NP\"],\n  \"dominant\": \"MP\",\n  \"count\": 21\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200227.png",
+    "gt": {
+     "P_O": 1,
+     "CB": 1,
+     "FG": 1,
+     "NP": 3
+    },
+    "det": {
+     "FG": 1,
+     "CB": 1,
+     "NP": 3,
+     "P_O": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"NP\", \"FG\", \"CB\", \"P_O\"],\n  \"dominant\": \"NP\",\n  \"count\": 6\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 14,
+    "count_within_2": false,
+    "tile": "scene/200807.png",
+    "gt": {
+     "V_Y_W": 4,
+     "K_N": 1,
+     "NP": 3,
+     "FG": 3,
+     "P_O": 2,
+     "LO": 2,
+     "CB": 1
+    },
+    "det": {
+     "FG": 4,
+     "CB": 5,
+     "NP": 5,
+     "P_O": 3,
+     "V_Y_W": 5,
+     "K_N": 1,
+     "LO": 2,
+     "MP": 5
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"NP\", \"V_Y_W\", \"MP\", \"FG\", \"P_O\", \"LO\", \"K_N\"],\n  \"dominant\": \"CB\",\n  \"count\": 30\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 2,
+    "count_within_2": true,
+    "tile": "scene/200588.png",
+    "gt": {
+     "CB": 1,
+     "FG": 1,
+     "LO": 1,
+     "NP": 2
+    },
+    "det": {
+     "FG": 4,
+     "LO": 2,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"FG\", \"LO\", \"NP\"],\n  \"dominant\": \"FG\",\n  \"count\": 7\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": true,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200561.png",
+    "gt": {
+     "NP": 4,
+     "MP": 1,
+     "K_N": 5,
+     "P_O": 2,
+     "FG": 2,
+     "CB": 1,
+     "V_Y_W": 1
+    },
+    "det": {
+     "FG": 2,
+     "MP": 1,
+     "CB": 2,
+     "K_N": 6,
+     "NP": 2,
+     "V_Y_W": 1,
+     "LO": 2,
+     "P_O": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"K_N\", \"FG\", \"CB\", \"NP\", \"LO\", \"MP\", \"V_Y_W\", \"P_O\"],\n  \"dominant\": \"K_N\",\n  \"count\": 17\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": false,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200073.png",
+    "gt": {
+     "LO": 5,
+     "V_Y_W": 3,
+     "K_N": 3,
+     "FG": 2,
+     "NP": 1,
+     "MP": 2,
+     "P_O": 1,
+     "CB": 1
+    },
+    "det": {
+     "FG": 2,
+     "MP": 3,
+     "P_O": 1,
+     "K_N": 3,
+     "V_Y_W": 3,
+     "LO": 3,
+     "NP": 2,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"MP\", \"K_N\", \"V_Y_W\", \"LO\", \"FG\", \"NP\", \"P_O\", \"CB\"],\n  \"dominant\": \"MP\",\n  \"count\": 18\n}\n```"
+   }
+  ],
+  "without": [
+   {
+    "set_f1": 0.769,
+    "dom_ok": false,
+    "count_abs_err": 6,
+    "count_within_2": false,
+    "tile": "scene/200555.png",
+    "gt": {
+     "FG": 2,
+     "V_Y_W": 3,
+     "MP": 1,
+     "P_O": 1,
+     "CB": 2
+    },
+    "det": {
+     "FG": 2,
+     "CB": 5,
+     "MP": 1,
+     "V_Y_W": 3,
+     "P_O": 1,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 8,
+    "count_within_2": false,
+    "tile": "scene/200103.png",
+    "gt": {
+     "FG": 2,
+     "P_O": 1,
+     "LO": 3,
+     "NP": 1,
+     "MP": 2,
+     "K_N": 1,
+     "V_Y_W": 1
+    },
+    "det": {
+     "FG": 2,
+     "MP": 2,
+     "NP": 4,
+     "K_N": 1,
+     "LO": 1,
+     "V_Y_W": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 12,
+    "count_within_2": false,
+    "tile": "scene/200023.png",
+    "gt": {
+     "CB": 2,
+     "NP": 2,
+     "P_O": 4,
+     "FG": 2,
+     "V_Y_W": 2,
+     "LO": 2,
+     "K_N": 1
+    },
+    "det": {
+     "FG": 2,
+     "CB": 2,
+     "P_O": 4,
+     "NP": 2,
+     "LO": 2,
+     "K_N": 1,
+     "V_Y_W": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.222,
+    "dom_ok": false,
+    "count_abs_err": 2,
+    "count_within_2": true,
+    "tile": "scene/200645.png",
+    "gt": {
+     "CB": 1
+    },
+    "det": {
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.667,
+    "dom_ok": false,
+    "count_abs_err": 3,
+    "count_within_2": false,
+    "tile": "scene/200239.png",
+    "gt": {
+     "NP": 3,
+     "MP": 1,
+     "P_O": 1,
+     "LO": 1
+    },
+    "det": {
+     "NP": 4,
+     "MP": 1,
+     "P_O": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.769,
+    "dom_ok": true,
+    "count_abs_err": 3,
+    "count_within_2": false,
+    "tile": "scene/200211.png",
+    "gt": {
+     "CB": 1,
+     "V_Y_W": 1,
+     "NP": 1,
+     "K_N": 1,
+     "MP": 2
+    },
+    "det": {
+     "MP": 3,
+     "CB": 2,
+     "NP": 1,
+     "K_N": 1,
+     "V_Y_W": 1,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 14,
+    "count_within_2": false,
+    "tile": "scene/200195.png",
+    "gt": {
+     "CB": 5,
+     "MP": 3,
+     "V_Y_W": 3,
+     "FG": 2,
+     "LO": 1,
+     "NP": 1,
+     "K_N": 2
+    },
+    "det": {
+     "FG": 2,
+     "CB": 5,
+     "MP": 3,
+     "NP": 2,
+     "K_N": 2,
+     "V_Y_W": 3,
+     "P_O": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": true,
+    "count_abs_err": 17,
+    "count_within_2": false,
+    "tile": "scene/200121.png",
+    "gt": {
+     "LO": 5,
+     "MP": 6,
+     "NP": 3,
+     "FG": 1,
+     "CB": 2,
+     "P_O": 2,
+     "V_Y_W": 1
+    },
+    "det": {
+     "FG": 1,
+     "CB": 2,
+     "MP": 6,
+     "P_O": 2,
+     "NP": 4,
+     "LO": 4,
+     "V_Y_W": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": true,
+    "count_abs_err": 6,
+    "count_within_2": false,
+    "tile": "scene/200643.png",
+    "gt": {
+     "MP": 2,
+     "K_N": 1,
+     "LO": 2,
+     "FG": 1,
+     "CB": 1,
+     "P_O": 1,
+     "V_Y_W": 1
+    },
+    "det": {
+     "FG": 2,
+     "MP": 2,
+     "CB": 4,
+     "LO": 2,
+     "K_N": 1,
+     "P_O": 1,
+     "V_Y_W": 1,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.545,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200098.png",
+    "gt": {
+     "MP": 1,
+     "P_O": 1,
+     "LO": 1
+    },
+    "det": {
+     "MP": 1,
+     "P_O": 2,
+     "NP": 1,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 10,
+    "count_within_2": false,
+    "tile": "scene/200582.png",
+    "gt": {
+     "LO": 1,
+     "NP": 1,
+     "K_N": 6,
+     "P_O": 1,
+     "MP": 2,
+     "V_Y_W": 1,
+     "FG": 1
+    },
+    "det": {
+     "FG": 3,
+     "MP": 2,
+     "K_N": 6,
+     "NP": 1,
+     "P_O": 2,
+     "V_Y_W": 1,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 9,
+    "count_within_2": false,
+    "tile": "scene/200850.png",
+    "gt": {
+     "MP": 2,
+     "V_Y_W": 2,
+     "CB": 2,
+     "FG": 3,
+     "P_O": 2,
+     "K_N": 1
+    },
+    "det": {
+     "FG": 3,
+     "CB": 3,
+     "MP": 2,
+     "P_O": 2,
+     "K_N": 1,
+     "V_Y_W": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": true,
+    "count_abs_err": 10,
+    "count_within_2": false,
+    "tile": "scene/200774.png",
+    "gt": {
+     "K_N": 2,
+     "FG": 1,
+     "MP": 3,
+     "CB": 3,
+     "LO": 2,
+     "NP": 1,
+     "P_O": 1
+    },
+    "det": {
+     "FG": 12,
+     "MP": 8,
+     "K_N": 2,
+     "P_O": 1,
+     "LO": 4,
+     "CB": 11,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.769,
+    "dom_ok": false,
+    "count_abs_err": 9,
+    "count_within_2": false,
+    "tile": "scene/200480.png",
+    "gt": {
+     "K_N": 3,
+     "LO": 2,
+     "P_O": 4,
+     "CB": 2,
+     "NP": 1
+    },
+    "det": {
+     "CB": 1,
+     "P_O": 4,
+     "K_N": 3,
+     "LO": 3,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 9,
+    "count_within_2": false,
+    "tile": "scene/200087.png",
+    "gt": {
+     "FG": 1,
+     "K_N": 2,
+     "V_Y_W": 2,
+     "CB": 3,
+     "P_O": 2,
+     "NP": 2
+    },
+    "det": {
+     "FG": 1,
+     "CB": 3,
+     "K_N": 2,
+     "NP": 2,
+     "P_O": 2,
+     "V_Y_W": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.667,
+    "dom_ok": false,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200517.png",
+    "gt": {
+     "V_Y_W": 1,
+     "P_O": 1,
+     "LO": 1,
+     "MP": 1
+    },
+    "det": {
+     "MP": 1,
+     "P_O": 1,
+     "V_Y_W": 1,
+     "NP": 1,
+     "CB": 3
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 10,
+    "count_within_2": false,
+    "tile": "scene/200371.png",
+    "gt": {
+     "FG": 4,
+     "NP": 4,
+     "LO": 1,
+     "P_O": 1,
+     "V_Y_W": 2,
+     "K_N": 1
+    },
+    "det": {
+     "FG": 4,
+     "K_N": 1,
+     "P_O": 1,
+     "NP": 5,
+     "V_Y_W": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.545,
+    "dom_ok": true,
+    "count_abs_err": 5,
+    "count_within_2": false,
+    "tile": "scene/200037.png",
+    "gt": {
+     "MP": 4,
+     "V_Y_W": 2,
+     "NP": 2
+    },
+    "det": {
+     "MP": 4,
+     "V_Y_W": 2,
+     "LO": 2,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 8,
+    "count_within_2": false,
+    "tile": "scene/200036.png",
+    "gt": {
+     "NP": 2,
+     "CB": 1,
+     "FG": 2,
+     "MP": 2,
+     "LO": 2,
+     "V_Y_W": 1,
+     "K_N": 1
+    },
+    "det": {
+     "FG": 2,
+     "CB": 1,
+     "MP": 2,
+     "K_N": 1,
+     "NP": 2,
+     "V_Y_W": 1,
+     "LO": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.667,
+    "dom_ok": false,
+    "count_abs_err": 2,
+    "count_within_2": true,
+    "tile": "scene/200092.png",
+    "gt": {
+     "K_N": 1,
+     "LO": 2,
+     "NP": 1,
+     "FG": 1
+    },
+    "det": {
+     "FG": 1,
+     "K_N": 1,
+     "NP": 2,
+     "P_O": 1,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 14,
+    "count_within_2": false,
+    "tile": "scene/200187.png",
+    "gt": {
+     "P_O": 5,
+     "NP": 4,
+     "CB": 2,
+     "V_Y_W": 1,
+     "K_N": 2,
+     "MP": 1,
+     "LO": 2
+    },
+    "det": {
+     "CB": 2,
+     "MP": 1,
+     "K_N": 2,
+     "P_O": 5,
+     "V_Y_W": 1,
+     "NP": 4,
+     "LO": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 15,
+    "count_within_2": false,
+    "tile": "scene/200205.png",
+    "gt": {
+     "NP": 5,
+     "P_O": 3,
+     "V_Y_W": 2,
+     "MP": 3,
+     "LO": 3,
+     "FG": 1,
+     "K_N": 1
+    },
+    "det": {
+     "MP": 3,
+     "FG": 1,
+     "K_N": 1,
+     "V_Y_W": 2,
+     "P_O": 3,
+     "LO": 4,
+     "NP": 4
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 6,
+    "count_within_2": false,
+    "tile": "scene/200446.png",
+    "gt": {
+     "NP": 2,
+     "P_O": 2,
+     "LO": 2,
+     "FG": 1,
+     "MP": 1,
+     "V_Y_W": 1
+    },
+    "det": {
+     "MP": 1,
+     "FG": 1,
+     "NP": 4,
+     "P_O": 2,
+     "LO": 1,
+     "V_Y_W": 1,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": true,
+    "count_abs_err": 10,
+    "count_within_2": false,
+    "tile": "scene/200525.png",
+    "gt": {
+     "P_O": 2,
+     "MP": 3,
+     "CB": 2,
+     "V_Y_W": 2,
+     "K_N": 1,
+     "LO": 2,
+     "NP": 1
+    },
+    "det": {
+     "MP": 3,
+     "CB": 4,
+     "P_O": 2,
+     "NP": 3,
+     "K_N": 1,
+     "V_Y_W": 2,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.545,
+    "dom_ok": false,
+    "count_abs_err": 6,
+    "count_within_2": false,
+    "tile": "scene/200026.png",
+    "gt": {
+     "LO": 4,
+     "FG": 4,
+     "V_Y_W": 1
+    },
+    "det": {
+     "FG": 4,
+     "NP": 2,
+     "V_Y_W": 1,
+     "LO": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.769,
+    "dom_ok": true,
+    "count_abs_err": 4,
+    "count_within_2": false,
+    "tile": "scene/200492.png",
+    "gt": {
+     "FG": 1,
+     "MP": 2,
+     "NP": 2,
+     "LO": 1,
+     "P_O": 1
+    },
+    "det": {
+     "FG": 3,
+     "MP": 3,
+     "NP": 2,
+     "P_O": 1,
+     "LO": 1,
+     "CB": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 14,
+    "count_within_2": false,
+    "tile": "scene/200167.png",
+    "gt": {
+     "V_Y_W": 3,
+     "NP": 3,
+     "FG": 6,
+     "LO": 2,
+     "K_N": 1,
+     "CB": 2
+    },
+    "det": {
+     "FG": 6,
+     "CB": 2,
+     "K_N": 1,
+     "NP": 4,
+     "V_Y_W": 2,
+     "LO": 3
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.222,
+    "dom_ok": false,
+    "count_abs_err": 2,
+    "count_within_2": true,
+    "tile": "scene/200622.png",
+    "gt": {
+     "NP": 1
+    },
+    "det": {
+     "LO": 1,
+     "NP": 1,
+     "CB": 1,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 11,
+    "count_within_2": false,
+    "tile": "scene/200563.png",
+    "gt": {
+     "NP": 1,
+     "P_O": 3,
+     "V_Y_W": 1,
+     "K_N": 2,
+     "LO": 3,
+     "FG": 3,
+     "CB": 1
+    },
+    "det": {
+     "FG": 4,
+     "CB": 2,
+     "LO": 3,
+     "K_N": 2,
+     "P_O": 3,
+     "NP": 2,
+     "V_Y_W": 1,
+     "MP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 3,
+    "count_within_2": false,
+    "tile": "scene/200606.png",
+    "gt": {
+     "FG": 1,
+     "K_N": 1,
+     "V_Y_W": 1,
+     "NP": 1,
+     "CB": 1,
+     "LO": 1
+    },
+    "det": {
+     "FG": 1,
+     "K_N": 1,
+     "LO": 2,
+     "V_Y_W": 2,
+     "CB": 3,
+     "MP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.4,
+    "dom_ok": false,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200838.png",
+    "gt": {
+     "CB": 1,
+     "LO": 1
+    },
+    "det": {
+     "CB": 7,
+     "NP": 1,
+     "P_O": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.222,
+    "dom_ok": true,
+    "count_abs_err": 2,
+    "count_within_2": true,
+    "tile": "scene/200367.png",
+    "gt": {
+     "MP": 1
+    },
+    "det": {
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 7,
+    "count_within_2": false,
+    "tile": "scene/200188.png",
+    "gt": {
+     "CB": 4,
+     "V_Y_W": 1,
+     "FG": 1,
+     "LO": 1,
+     "P_O": 2,
+     "NP": 1
+    },
+    "det": {
+     "FG": 1,
+     "CB": 4,
+     "NP": 1,
+     "P_O": 2,
+     "V_Y_W": 1,
+     "LO": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 15,
+    "count_within_2": false,
+    "tile": "scene/200400.png",
+    "gt": {
+     "FG": 2,
+     "MP": 3,
+     "NP": 2,
+     "K_N": 2,
+     "CB": 2,
+     "V_Y_W": 3,
+     "LO": 2,
+     "P_O": 2
+    },
+    "det": {
+     "FG": 2,
+     "CB": 3,
+     "MP": 3,
+     "NP": 1,
+     "K_N": 2,
+     "LO": 3,
+     "V_Y_W": 3,
+     "P_O": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.667,
+    "dom_ok": false,
+    "count_abs_err": 3,
+    "count_within_2": false,
+    "tile": "scene/200516.png",
+    "gt": {
+     "MP": 1,
+     "LO": 1,
+     "NP": 2,
+     "K_N": 2
+    },
+    "det": {
+     "MP": 2,
+     "LO": 2,
+     "K_N": 2,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.667,
+    "dom_ok": false,
+    "count_abs_err": 3,
+    "count_within_2": false,
+    "tile": "scene/200243.png",
+    "gt": {
+     "NP": 2,
+     "FG": 2,
+     "MP": 1,
+     "LO": 1
+    },
+    "det": {
+     "FG": 2,
+     "MP": 2,
+     "NP": 3
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 11,
+    "count_within_2": false,
+    "tile": "scene/200697.png",
+    "gt": {
+     "LO": 4,
+     "V_Y_W": 1,
+     "MP": 2,
+     "FG": 2,
+     "NP": 1,
+     "CB": 3,
+     "P_O": 1
+    },
+    "det": {
+     "FG": 7,
+     "CB": 3,
+     "MP": 2,
+     "LO": 5,
+     "V_Y_W": 1,
+     "P_O": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 13,
+    "count_within_2": false,
+    "tile": "scene/200759.png",
+    "gt": {
+     "LO": 3,
+     "FG": 2,
+     "V_Y_W": 3,
+     "NP": 1,
+     "MP": 4,
+     "P_O": 1,
+     "CB": 1,
+     "K_N": 1
+    },
+    "det": {
+     "FG": 2,
+     "CB": 2,
+     "V_Y_W": 3,
+     "MP": 4,
+     "P_O": 1,
+     "NP": 2,
+     "LO": 2,
+     "K_N": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.222,
+    "dom_ok": false,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200008.png",
+    "gt": {
+     "FG": 2
+    },
+    "det": {
+     "FG": 2,
+     "CB": 5,
+     "LO": 1,
+     "MP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.4,
+    "dom_ok": true,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200657.png",
+    "gt": {
+     "MP": 1,
+     "FG": 1
+    },
+    "det": {
+     "FG": 1,
+     "MP": 1,
+     "V_Y_W": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": true,
+    "count_abs_err": 9,
+    "count_within_2": false,
+    "tile": "scene/200693.png",
+    "gt": {
+     "MP": 3,
+     "P_O": 3,
+     "LO": 1,
+     "CB": 3,
+     "V_Y_W": 1,
+     "K_N": 1
+    },
+    "det": {
+     "MP": 6,
+     "K_N": 1,
+     "CB": 8,
+     "P_O": 3,
+     "V_Y_W": 1,
+     "LO": 2,
+     "FG": 8,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.545,
+    "dom_ok": false,
+    "count_abs_err": 2,
+    "count_within_2": true,
+    "tile": "scene/200137.png",
+    "gt": {
+     "K_N": 1,
+     "V_Y_W": 3,
+     "CB": 1
+    },
+    "det": {
+     "K_N": 1,
+     "V_Y_W": 3
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.667,
+    "dom_ok": false,
+    "count_abs_err": 5,
+    "count_within_2": false,
+    "tile": "scene/200599.png",
+    "gt": {
+     "V_Y_W": 1,
+     "NP": 4,
+     "LO": 1,
+     "MP": 2
+    },
+    "det": {
+     "LO": 4,
+     "MP": 7,
+     "V_Y_W": 1,
+     "NP": 1,
+     "CB": 9,
+     "FG": 5,
+     "P_O": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.4,
+    "dom_ok": false,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200832.png",
+    "gt": {
+     "K_N": 2,
+     "V_Y_W": 1
+    },
+    "det": {
+     "K_N": 2,
+     "V_Y_W": 1,
+     "MP": 4,
+     "CB": 7,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 11,
+    "count_within_2": false,
+    "tile": "scene/200293.png",
+    "gt": {
+     "V_Y_W": 4,
+     "LO": 2,
+     "NP": 2,
+     "MP": 3,
+     "FG": 1,
+     "P_O": 2
+    },
+    "det": {
+     "MP": 4,
+     "FG": 2,
+     "V_Y_W": 4,
+     "P_O": 3,
+     "NP": 4,
+     "LO": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 12,
+    "count_within_2": false,
+    "tile": "scene/200795.png",
+    "gt": {
+     "FG": 3,
+     "NP": 5,
+     "LO": 2,
+     "V_Y_W": 1,
+     "P_O": 3,
+     "CB": 1
+    },
+    "det": {
+     "FG": 6,
+     "NP": 5,
+     "V_Y_W": 1,
+     "P_O": 5,
+     "CB": 5,
+     "LO": 2,
+     "MP": 3
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 12,
+    "count_within_2": false,
+    "tile": "scene/200135.png",
+    "gt": {
+     "K_N": 5,
+     "V_Y_W": 2,
+     "CB": 1,
+     "P_O": 2,
+     "FG": 2,
+     "MP": 1,
+     "LO": 2
+    },
+    "det": {
+     "FG": 3,
+     "CB": 1,
+     "K_N": 5,
+     "P_O": 2,
+     "V_Y_W": 2,
+     "NP": 2,
+     "MP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": true,
+    "count_abs_err": 12,
+    "count_within_2": false,
+    "tile": "scene/200183.png",
+    "gt": {
+     "MP": 3,
+     "K_N": 1,
+     "P_O": 2,
+     "V_Y_W": 2,
+     "FG": 2,
+     "CB": 2,
+     "LO": 2,
+     "NP": 1
+    },
+    "det": {
+     "FG": 2,
+     "MP": 3,
+     "CB": 2,
+     "K_N": 1,
+     "V_Y_W": 2,
+     "P_O": 2,
+     "NP": 2,
+     "LO": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 6,
+    "count_within_2": false,
+    "tile": "scene/200659.png",
+    "gt": {
+     "V_Y_W": 1,
+     "P_O": 2,
+     "CB": 2,
+     "MP": 1,
+     "NP": 1,
+     "FG": 1,
+     "LO": 1
+    },
+    "det": {
+     "FG": 9,
+     "MP": 3,
+     "CB": 2,
+     "LO": 2,
+     "NP": 2,
+     "P_O": 2,
+     "V_Y_W": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 11,
+    "count_within_2": false,
+    "tile": "scene/200289.png",
+    "gt": {
+     "LO": 6,
+     "CB": 3,
+     "NP": 1,
+     "P_O": 1,
+     "FG": 1,
+     "V_Y_W": 2
+    },
+    "det": {
+     "CB": 3,
+     "FG": 1,
+     "LO": 5,
+     "V_Y_W": 2,
+     "P_O": 1,
+     "NP": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 14,
+    "count_within_2": false,
+    "tile": "scene/200843.png",
+    "gt": {
+     "LO": 3,
+     "K_N": 3,
+     "NP": 4,
+     "P_O": 1,
+     "CB": 1,
+     "V_Y_W": 3,
+     "MP": 2
+    },
+    "det": {
+     "P_O": 2,
+     "MP": 4,
+     "K_N": 3,
+     "NP": 5,
+     "V_Y_W": 4,
+     "LO": 2,
+     "CB": 8,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.4,
+    "dom_ok": false,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200829.png",
+    "gt": {
+     "NP": 1,
+     "K_N": 2
+    },
+    "det": {
+     "K_N": 2,
+     "LO": 3,
+     "CB": 14,
+     "V_Y_W": 1,
+     "FG": 2,
+     "MP": 2,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 7,
+    "count_within_2": false,
+    "tile": "scene/200332.png",
+    "gt": {
+     "P_O": 2,
+     "CB": 2,
+     "MP": 1,
+     "NP": 1,
+     "LO": 1,
+     "FG": 2,
+     "K_N": 1
+    },
+    "det": {
+     "CB": 2,
+     "FG": 2,
+     "MP": 1,
+     "K_N": 1,
+     "NP": 2,
+     "P_O": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 4,
+    "count_within_2": false,
+    "tile": "scene/200095.png",
+    "gt": {
+     "NP": 1,
+     "V_Y_W": 2,
+     "LO": 1,
+     "FG": 1,
+     "CB": 1,
+     "K_N": 1
+    },
+    "det": {
+     "CB": 2,
+     "K_N": 1,
+     "LO": 1,
+     "FG": 3,
+     "V_Y_W": 2,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": false,
+    "count_abs_err": 17,
+    "count_within_2": false,
+    "tile": "scene/200310.png",
+    "gt": {
+     "MP": 2,
+     "NP": 2,
+     "FG": 3,
+     "CB": 3,
+     "K_N": 4,
+     "LO": 3,
+     "V_Y_W": 2,
+     "P_O": 1
+    },
+    "det": {
+     "FG": 4,
+     "MP": 3,
+     "CB": 3,
+     "K_N": 4,
+     "LO": 2,
+     "NP": 2,
+     "V_Y_W": 2,
+     "P_O": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 16,
+    "count_within_2": false,
+    "tile": "scene/200733.png",
+    "gt": {
+     "LO": 4,
+     "CB": 3,
+     "FG": 3,
+     "V_Y_W": 4,
+     "K_N": 1,
+     "MP": 2,
+     "P_O": 2
+    },
+    "det": {
+     "FG": 5,
+     "CB": 5,
+     "P_O": 4,
+     "NP": 2,
+     "MP": 4,
+     "LO": 2,
+     "K_N": 1,
+     "V_Y_W": 4
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": true,
+    "count_abs_err": 10,
+    "count_within_2": false,
+    "tile": "scene/200297.png",
+    "gt": {
+     "MP": 5,
+     "P_O": 2,
+     "K_N": 2,
+     "V_Y_W": 1,
+     "NP": 1,
+     "CB": 1,
+     "FG": 1
+    },
+    "det": {
+     "FG": 2,
+     "MP": 5,
+     "K_N": 2,
+     "CB": 1,
+     "P_O": 2,
+     "V_Y_W": 1,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.4,
+    "dom_ok": true,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200526.png",
+    "gt": {
+     "MP": 3,
+     "LO": 1
+    },
+    "det": {
+     "MP": 3,
+     "NP": 1,
+     "P_O": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": false,
+    "count_abs_err": 16,
+    "count_within_2": false,
+    "tile": "scene/200226.png",
+    "gt": {
+     "V_Y_W": 6,
+     "CB": 2,
+     "P_O": 2,
+     "K_N": 2,
+     "NP": 2,
+     "LO": 2,
+     "MP": 1,
+     "FG": 2
+    },
+    "det": {
+     "FG": 3,
+     "CB": 2,
+     "MP": 1,
+     "K_N": 2,
+     "P_O": 2,
+     "NP": 2,
+     "V_Y_W": 6,
+     "LO": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 16,
+    "count_within_2": false,
+    "tile": "scene/200696.png",
+    "gt": {
+     "P_O": 7,
+     "V_Y_W": 1,
+     "FG": 1,
+     "CB": 2,
+     "LO": 4,
+     "NP": 2,
+     "MP": 2
+    },
+    "det": {
+     "CB": 2,
+     "FG": 2,
+     "MP": 3,
+     "P_O": 7,
+     "LO": 7,
+     "V_Y_W": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 5,
+    "count_within_2": false,
+    "tile": "scene/200049.png",
+    "gt": {
+     "LO": 1,
+     "P_O": 2,
+     "CB": 1,
+     "MP": 2,
+     "V_Y_W": 1,
+     "NP": 1
+    },
+    "det": {
+     "MP": 2,
+     "CB": 1,
+     "NP": 1,
+     "LO": 1,
+     "P_O": 2,
+     "V_Y_W": 1,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 15,
+    "count_within_2": false,
+    "tile": "scene/200635.png",
+    "gt": {
+     "LO": 5,
+     "MP": 3,
+     "V_Y_W": 2,
+     "K_N": 1,
+     "P_O": 4,
+     "NP": 2,
+     "FG": 1
+    },
+    "det": {
+     "FG": 6,
+     "MP": 6,
+     "P_O": 4,
+     "NP": 4,
+     "LO": 8,
+     "K_N": 1,
+     "V_Y_W": 2,
+     "CB": 17
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.667,
+    "dom_ok": false,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200409.png",
+    "gt": {
+     "FG": 1,
+     "K_N": 1,
+     "V_Y_W": 1,
+     "P_O": 1
+    },
+    "det": {
+     "FG": 1,
+     "K_N": 1,
+     "MP": 2,
+     "P_O": 1,
+     "V_Y_W": 2,
+     "CB": 3
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.667,
+    "dom_ok": false,
+    "count_abs_err": 2,
+    "count_within_2": true,
+    "tile": "scene/200473.png",
+    "gt": {
+     "FG": 1,
+     "LO": 1,
+     "V_Y_W": 2,
+     "MP": 1
+    },
+    "det": {
+     "FG": 1,
+     "MP": 1,
+     "NP": 1,
+     "V_Y_W": 2,
+     "LO": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 13,
+    "count_within_2": false,
+    "tile": "scene/200112.png",
+    "gt": {
+     "LO": 2,
+     "K_N": 2,
+     "V_Y_W": 3,
+     "FG": 4,
+     "P_O": 1,
+     "MP": 3,
+     "NP": 1
+    },
+    "det": {
+     "FG": 4,
+     "MP": 3,
+     "P_O": 1,
+     "V_Y_W": 3,
+     "NP": 2,
+     "K_N": 2,
+     "LO": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 7,
+    "count_within_2": false,
+    "tile": "scene/200329.png",
+    "gt": {
+     "CB": 2,
+     "NP": 1,
+     "MP": 1,
+     "V_Y_W": 2,
+     "LO": 3,
+     "K_N": 1
+    },
+    "det": {
+     "CB": 2,
+     "MP": 1,
+     "V_Y_W": 2,
+     "LO": 2,
+     "K_N": 1,
+     "NP": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 6,
+    "count_within_2": false,
+    "tile": "scene/200081.png",
+    "gt": {
+     "LO": 3,
+     "MP": 2,
+     "CB": 1,
+     "FG": 1,
+     "P_O": 1,
+     "V_Y_W": 1
+    },
+    "det": {
+     "FG": 1,
+     "MP": 2,
+     "NP": 2,
+     "LO": 1,
+     "V_Y_W": 1,
+     "P_O": 1,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.769,
+    "dom_ok": false,
+    "count_abs_err": 4,
+    "count_within_2": false,
+    "tile": "scene/200485.png",
+    "gt": {
+     "V_Y_W": 2,
+     "NP": 2,
+     "LO": 1,
+     "P_O": 1,
+     "CB": 1
+    },
+    "det": {
+     "CB": 3,
+     "NP": 2,
+     "V_Y_W": 2,
+     "LO": 1,
+     "P_O": 1,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.545,
+    "dom_ok": true,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200254.png",
+    "gt": {
+     "MP": 1,
+     "CB": 1,
+     "FG": 1
+    },
+    "det": {
+     "MP": 1,
+     "FG": 1,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.545,
+    "dom_ok": false,
+    "count_abs_err": 2,
+    "count_within_2": true,
+    "tile": "scene/200712.png",
+    "gt": {
+     "LO": 2,
+     "FG": 1,
+     "NP": 2
+    },
+    "det": {
+     "FG": 1,
+     "LO": 2,
+     "NP": 2,
+     "P_O": 1,
+     "MP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 16,
+    "count_within_2": false,
+    "tile": "scene/200546.png",
+    "gt": {
+     "LO": 6,
+     "CB": 3,
+     "V_Y_W": 2,
+     "MP": 4,
+     "P_O": 1,
+     "K_N": 1,
+     "NP": 2
+    },
+    "det": {
+     "MP": 4,
+     "CB": 3,
+     "NP": 4,
+     "K_N": 1,
+     "P_O": 2,
+     "V_Y_W": 2,
+     "LO": 3,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": false,
+    "count_abs_err": 16,
+    "count_within_2": false,
+    "tile": "scene/200536.png",
+    "gt": {
+     "FG": 1,
+     "CB": 3,
+     "P_O": 3,
+     "V_Y_W": 5,
+     "K_N": 2,
+     "MP": 2,
+     "NP": 2,
+     "LO": 1
+    },
+    "det": {
+     "FG": 1,
+     "CB": 3,
+     "MP": 2,
+     "K_N": 2,
+     "P_O": 3,
+     "V_Y_W": 5,
+     "NP": 1,
+     "LO": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": true,
+    "count_abs_err": 7,
+    "count_within_2": false,
+    "tile": "scene/200315.png",
+    "gt": {
+     "MP": 2,
+     "K_N": 2,
+     "V_Y_W": 2,
+     "P_O": 1,
+     "CB": 1,
+     "LO": 1,
+     "NP": 1
+    },
+    "det": {
+     "MP": 2,
+     "CB": 1,
+     "V_Y_W": 2,
+     "K_N": 2,
+     "NP": 1,
+     "LO": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 17,
+    "count_within_2": false,
+    "tile": "scene/200509.png",
+    "gt": {
+     "CB": 8,
+     "NP": 3,
+     "K_N": 3,
+     "V_Y_W": 2,
+     "LO": 1,
+     "FG": 2,
+     "MP": 1
+    },
+    "det": {
+     "FG": 2,
+     "CB": 8,
+     "K_N": 3,
+     "NP": 3,
+     "V_Y_W": 2,
+     "LO": 1,
+     "MP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.769,
+    "dom_ok": false,
+    "count_abs_err": 3,
+    "count_within_2": false,
+    "tile": "scene/200164.png",
+    "gt": {
+     "V_Y_W": 1,
+     "LO": 2,
+     "FG": 1,
+     "P_O": 1,
+     "MP": 1
+    },
+    "det": {
+     "FG": 1,
+     "MP": 1,
+     "P_O": 1,
+     "LO": 2,
+     "NP": 1,
+     "CB": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.667,
+    "dom_ok": false,
+    "count_abs_err": 2,
+    "count_within_2": true,
+    "tile": "scene/200609.png",
+    "gt": {
+     "V_Y_W": 1,
+     "P_O": 2,
+     "MP": 1,
+     "NP": 1
+    },
+    "det": {
+     "MP": 1,
+     "P_O": 2,
+     "V_Y_W": 1,
+     "LO": 1,
+     "FG": 2,
+     "CB": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 9,
+    "count_within_2": false,
+    "tile": "scene/200071.png",
+    "gt": {
+     "LO": 4,
+     "FG": 1,
+     "NP": 2,
+     "P_O": 2,
+     "K_N": 2,
+     "MP": 1
+    },
+    "det": {
+     "FG": 1,
+     "MP": 1,
+     "K_N": 2,
+     "LO": 5,
+     "P_O": 3,
+     "CB": 2,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": true,
+    "count_abs_err": 13,
+    "count_within_2": false,
+    "tile": "scene/200052.png",
+    "gt": {
+     "LO": 3,
+     "MP": 5,
+     "K_N": 2,
+     "V_Y_W": 1,
+     "CB": 1,
+     "FG": 4
+    },
+    "det": {
+     "FG": 4,
+     "CB": 1,
+     "MP": 5,
+     "K_N": 2,
+     "LO": 3,
+     "V_Y_W": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.667,
+    "dom_ok": false,
+    "count_abs_err": 2,
+    "count_within_2": true,
+    "tile": "scene/200571.png",
+    "gt": {
+     "NP": 1,
+     "K_N": 2,
+     "FG": 1,
+     "MP": 1
+    },
+    "det": {
+     "FG": 1,
+     "MP": 1,
+     "K_N": 2,
+     "NP": 1,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 15,
+    "count_within_2": false,
+    "tile": "scene/200197.png",
+    "gt": {
+     "CB": 3,
+     "V_Y_W": 3,
+     "LO": 3,
+     "FG": 5,
+     "NP": 1,
+     "P_O": 1,
+     "K_N": 2
+    },
+    "det": {
+     "FG": 5,
+     "CB": 3,
+     "K_N": 2,
+     "V_Y_W": 3,
+     "LO": 3,
+     "P_O": 1,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.4,
+    "dom_ok": false,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200670.png",
+    "gt": {
+     "P_O": 2,
+     "CB": 2
+    },
+    "det": {
+     "CB": 3,
+     "P_O": 2,
+     "NP": 1,
+     "MP": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.4,
+    "dom_ok": false,
+    "count_abs_err": 1,
+    "count_within_2": true,
+    "tile": "scene/200251.png",
+    "gt": {
+     "V_Y_W": 1,
+     "P_O": 1
+    },
+    "det": {
+     "P_O": 1,
+     "V_Y_W": 1,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": false,
+    "count_abs_err": 16,
+    "count_within_2": false,
+    "tile": "scene/200756.png",
+    "gt": {
+     "K_N": 2,
+     "NP": 2,
+     "P_O": 4,
+     "FG": 5,
+     "MP": 1,
+     "V_Y_W": 2,
+     "LO": 2,
+     "CB": 1
+    },
+    "det": {
+     "FG": 6,
+     "MP": 5,
+     "CB": 1,
+     "P_O": 4,
+     "LO": 1,
+     "K_N": 2,
+     "NP": 3,
+     "V_Y_W": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.667,
+    "dom_ok": false,
+    "count_abs_err": 3,
+    "count_within_2": false,
+    "tile": "scene/200827.png",
+    "gt": {
+     "MP": 1,
+     "K_N": 2,
+     "V_Y_W": 2,
+     "FG": 1
+    },
+    "det": {
+     "FG": 10,
+     "K_N": 2,
+     "V_Y_W": 2,
+     "CB": 29,
+     "P_O": 1,
+     "NP": 3,
+     "MP": 6
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.545,
+    "dom_ok": false,
+    "count_abs_err": 0,
+    "count_within_2": true,
+    "tile": "scene/200097.png",
+    "gt": {
+     "V_Y_W": 1,
+     "K_N": 1,
+     "CB": 1
+    },
+    "det": {
+     "CB": 1,
+     "K_N": 1,
+     "V_Y_W": 1,
+     "P_O": 1,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.769,
+    "dom_ok": false,
+    "count_abs_err": 6,
+    "count_within_2": false,
+    "tile": "scene/200761.png",
+    "gt": {
+     "LO": 2,
+     "K_N": 2,
+     "MP": 2,
+     "CB": 2,
+     "V_Y_W": 1
+    },
+    "det": {
+     "MP": 2,
+     "CB": 3,
+     "V_Y_W": 1,
+     "LO": 1,
+     "NP": 1,
+     "K_N": 2,
+     "P_O": 1,
+     "FG": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 16,
+    "count_within_2": false,
+    "tile": "scene/200769.png",
+    "gt": {
+     "P_O": 2,
+     "FG": 5,
+     "K_N": 5,
+     "MP": 2,
+     "V_Y_W": 2,
+     "CB": 2,
+     "LO": 1
+    },
+    "det": {
+     "FG": 11,
+     "K_N": 5,
+     "V_Y_W": 2,
+     "MP": 15,
+     "P_O": 1,
+     "LO": 3,
+     "CB": 6
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 6,
+    "count_within_2": false,
+    "tile": "scene/200404.png",
+    "gt": {
+     "CB": 2,
+     "V_Y_W": 2,
+     "LO": 2,
+     "K_N": 1,
+     "P_O": 1,
+     "NP": 1
+    },
+    "det": {
+     "CB": 2,
+     "V_Y_W": 2,
+     "K_N": 1,
+     "P_O": 1,
+     "NP": 3,
+     "FG": 1,
+     "MP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": true,
+    "count_abs_err": 10,
+    "count_within_2": false,
+    "tile": "scene/200553.png",
+    "gt": {
+     "K_N": 1,
+     "FG": 2,
+     "P_O": 2,
+     "NP": 2,
+     "MP": 4,
+     "V_Y_W": 1,
+     "LO": 1
+    },
+    "det": {
+     "FG": 2,
+     "MP": 4,
+     "K_N": 1,
+     "P_O": 2,
+     "V_Y_W": 1,
+     "NP": 3
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.667,
+    "dom_ok": true,
+    "count_abs_err": 3,
+    "count_within_2": false,
+    "tile": "scene/200316.png",
+    "gt": {
+     "MP": 2,
+     "K_N": 2,
+     "V_Y_W": 1,
+     "P_O": 1
+    },
+    "det": {
+     "MP": 3,
+     "K_N": 2,
+     "V_Y_W": 1,
+     "P_O": 1,
+     "LO": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.222,
+    "dom_ok": false,
+    "count_abs_err": 2,
+    "count_within_2": true,
+    "tile": "scene/200142.png",
+    "gt": {
+     "P_O": 1
+    },
+    "det": {
+     "CB": 4
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 10,
+    "count_within_2": false,
+    "tile": "scene/200322.png",
+    "gt": {
+     "FG": 3,
+     "P_O": 3,
+     "V_Y_W": 1,
+     "MP": 1,
+     "NP": 4,
+     "LO": 1
+    },
+    "det": {
+     "FG": 4,
+     "MP": 2,
+     "NP": 3,
+     "P_O": 3,
+     "V_Y_W": 1,
+     "LO": 2,
+     "CB": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 7,
+    "count_within_2": false,
+    "tile": "scene/200307.png",
+    "gt": {
+     "V_Y_W": 4,
+     "CB": 1,
+     "LO": 1,
+     "NP": 2,
+     "FG": 1,
+     "K_N": 1
+    },
+    "det": {
+     "FG": 1,
+     "CB": 1,
+     "K_N": 1,
+     "V_Y_W": 4,
+     "LO": 1,
+     "NP": 2
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.857,
+    "dom_ok": false,
+    "count_abs_err": 5,
+    "count_within_2": false,
+    "tile": "scene/200177.png",
+    "gt": {
+     "LO": 2,
+     "P_O": 1,
+     "FG": 2,
+     "MP": 1,
+     "CB": 1,
+     "K_N": 1
+    },
+    "det": {
+     "FG": 2,
+     "MP": 1,
+     "CB": 1,
+     "LO": 2,
+     "K_N": 1,
+     "P_O": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 17,
+    "count_within_2": false,
+    "tile": "scene/200578.png",
+    "gt": {
+     "K_N": 2,
+     "CB": 3,
+     "MP": 4,
+     "P_O": 6,
+     "NP": 1,
+     "LO": 3,
+     "FG": 1
+    },
+    "det": {
+     "MP": 5,
+     "FG": 2,
+     "CB": 2,
+     "P_O": 5,
+     "K_N": 2,
+     "NP": 2,
+     "LO": 3
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.667,
+    "dom_ok": false,
+    "count_abs_err": 3,
+    "count_within_2": false,
+    "tile": "scene/200227.png",
+    "gt": {
+     "P_O": 1,
+     "CB": 1,
+     "FG": 1,
+     "NP": 3
+    },
+    "det": {
+     "FG": 1,
+     "CB": 1,
+     "NP": 3,
+     "P_O": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 13,
+    "count_within_2": false,
+    "tile": "scene/200807.png",
+    "gt": {
+     "V_Y_W": 4,
+     "K_N": 1,
+     "NP": 3,
+     "FG": 3,
+     "P_O": 2,
+     "LO": 2,
+     "CB": 1
+    },
+    "det": {
+     "FG": 4,
+     "CB": 5,
+     "NP": 5,
+     "P_O": 3,
+     "V_Y_W": 5,
+     "K_N": 1,
+     "LO": 2,
+     "MP": 5
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.667,
+    "dom_ok": false,
+    "count_abs_err": 2,
+    "count_within_2": true,
+    "tile": "scene/200588.png",
+    "gt": {
+     "CB": 1,
+     "FG": 1,
+     "LO": 1,
+     "NP": 2
+    },
+    "det": {
+     "FG": 4,
+     "LO": 2,
+     "NP": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 0.933,
+    "dom_ok": false,
+    "count_abs_err": 13,
+    "count_within_2": false,
+    "tile": "scene/200561.png",
+    "gt": {
+     "NP": 4,
+     "MP": 1,
+     "K_N": 5,
+     "P_O": 2,
+     "FG": 2,
+     "CB": 1,
+     "V_Y_W": 1
+    },
+    "det": {
+     "FG": 2,
+     "MP": 1,
+     "CB": 2,
+     "K_N": 6,
+     "NP": 2,
+     "V_Y_W": 1,
+     "LO": 2,
+     "P_O": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   },
+   {
+    "set_f1": 1.0,
+    "dom_ok": false,
+    "count_abs_err": 15,
+    "count_within_2": false,
+    "tile": "scene/200073.png",
+    "gt": {
+     "LO": 5,
+     "V_Y_W": 3,
+     "K_N": 3,
+     "FG": 2,
+     "NP": 1,
+     "MP": 2,
+     "P_O": 1,
+     "CB": 1
+    },
+    "det": {
+     "FG": 2,
+     "MP": 3,
+     "P_O": 1,
+     "K_N": 3,
+     "V_Y_W": 3,
+     "LO": 3,
+     "NP": 2,
+     "CB": 1
+    },
+    "json_ok": true,
+    "raw": "```json\n{\n  \"classes\": [\"CB\", \"MP\", \"FG\", \"NP\", \"LO\", \"K_N\", \"P_O\", \"V_Y_W\"],\n  \"dominant\": \"MP\",\n  \"count\": 3\n}\n```"
+   }
+  ]
+ },
+ "seconds": 147.1
+}

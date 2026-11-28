@@ -135,6 +135,16 @@ data/      不入库:原始数据、切片、指令 JSONL(见 .gitignore)
 - [x] **vLLM 部署 demo(2026-11-28,repo① 收尾)**:OpenAI 兼容服务(`vllm serve` + `--served-model-name qwen-vl`),13 tiles 全走标准 SDK 协议:**JSON 13/13、均值延迟 0.74s**(0.62-0.85),较 transformers 逐样本推理快约一倍;系统卡见 [MODEL_CARD.md](MODEL_CARD.md);客户端 `deploy/vllm_client_demo.py`(任意 OpenAI SDK 应用可接入——无人机/机械臂 Agent 的"理解层")。环境注:vLLM 最新版拉 torch 2.14+cu130,AutoDL 驱动 595.91(CUDA 13.2)兼容 ✓
 - [x] **repo① 主体完成**:数据管线 → 零样本基线 → 骨干对比 → grounding 消融 → 泄漏自查 → Route C(dominant 8.4 倍提升)→ vLLM 部署 + 模型卡。剩余可选项:GitHub 推送(手动)、QLoRA 保险、Houston/MUUFL 多数据集扩展
 - [x] **Route C 一体化服务(2026-11-28)**:`deploy/pipeline_service.py`(FastAPI :8010)把 **DD-CMSE 感知证据 + VLM 推理**打包为单一 API——`/analyze` 自动完成"查证据(DD 优先/kNN 回退)→ 组装 prompt → 调 vLLM(:8000)→ 结构化返回";`/compare` 有/无证据对照(实测 tile_0006:有证据"林地62%"✓,无证据"植被70%"✗);repo② Agent 与 repo④ 无人机接此端点而非裸 vLLM
+- [x] **v0.3 Route C 扩展:检测 grounding(2026-11-28,已发表 ISPRS 的 SpecDETR × 自建 SPOD 基准)**:
+
+  | 证据源(100 cubes SPOD 8 类点目标) | 类目 F1 | dominant acc | 计数 MAE | 计数容差命中率 |
+  |---|---|---|---|---|
+  | VLM 无证据 | 0.774 | 0.21 | 7.7 | 0.24 |
+  | **VLM + SpecDETR 计数证据** | **0.859** | **0.45** | **4.0** | **0.65** |
+
+  - SpecDETR(用户改进版)推理复现:bbox_mAP **0.737**(曾因 config-checkpoint 不匹配得 0,教训同 DD-CMSE:"改进实验的 checkpoint 必须配它自己的运行时 config")
+  - 检测证据模板 = **计数型**("共N个目标:FG×3、MP×1...")替代占比模板;工程要点:mmcv._ext 缺失用 PEP 562 stub + torchvision nms 等价实现,torch 2.14 weights_only 新默认需 patch mmengine
+  - **结论与分类线一致**:证据注入使 dominant 2.1 倍、计数误差减半;架构可插拔性在"分类+检测"双任务验证完毕
 - [ ] (可选保险)QLoRA:仅当 v0 暴露可量化短板 —— **已满足(主导类 9.1%)**,待排期
 
 License:代码 MIT(拟),数据遵循各基准原许可。
